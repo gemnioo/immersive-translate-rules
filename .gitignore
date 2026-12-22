@@ -1,0 +1,5 @@
+__pycache__/
+*.orig-feed
+immersive-translate.user.js
+rules-*.json
+.DS_Store

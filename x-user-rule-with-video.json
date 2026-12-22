@@ -1,0 +1,118 @@
+[
+  {
+    "id": "twitter",
+    "excludeMatches.add": [
+      "x.com/i/account_analytics*",
+      "x.com/i/chat*",
+      "x.com/settings*"
+    ],
+    "selectors.add": [
+      "[data-testid='tweet'] .css-175oi2r span",
+      "[data-base-ui-portal] > [data-open][data-side][role='presentation'] > [data-open][data-base-ui-focusable] .line-clamp-3[dir=auto]",
+      "[data-testid='UserCell'] [class='css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3']",
+      "[data-testid='inlinePrompt']",
+      "[data-testid=primaryColumn] [class='css-175oi2r r-kzbkwu r-3pj75a'] > div > span[class='css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3']",
+      "[style*='-webkit-line-clamp']",
+      "span[class='css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3 r-n6v787 r-1cwl3u0']",
+      ".font-chirp.text-body.font-normal",
+      "article h1,article .x-article-body",
+      "[data-navigation-stop] > article > div > div > div[dir='auto'].text-lead.text-primary.whitespace-pre-wrap",
+      "[data-navigation-stop] > article > div > div > div > div[dir='auto'].text-body.text-primary.whitespace-pre-wrap",
+      "[data-navigation-stop] > article > article > div > div > div > div[dir='auto'].text-body.text-primary.whitespace-pre-wrap",
+      "[data-slot='embedded-tweet-frame'] article div[dir='auto'].text-body.text-primary.whitespace-pre-wrap"
+    ],
+    "selectors.remove": [
+      "[role=dialog]"
+    ],
+    "excludeSelectors.add": [
+      "[data-testid=UserProfileHeader_Items]",
+      "[role='tab']",
+      "[data-testid=hoverCardParent] [role=menuitem]",
+      "[data-testid=sidebarColumn]",
+      "h2[role=heading]",
+      "[class='css-175oi2r r-1awozwy r-18u37iz r-1wtj0ep r-6gpygo'],[class='css-175oi2r r-1d09ksm r-18u37iz r-1wbh5a2 r-1471scf'],[class='css-175oi2r r-1kbdv8c r-18u37iz r-1wtj0ep r-1ye8kvj r-1s2bzr4']",
+      ".imt-caption-container *",
+      "[data-testid=videoComponent]"
+    ],
+    "additionalExcludeSelectors.add": [
+      "button[class~='text-brand'][class~='hover:underline']"
+    ],
+    "mutationExcludeSelectors.add": [
+      "div[dir='auto'].text-body.text-primary.whitespace-pre-wrap *"
+    ],
+    "additionalStayOriginalSelectors.add": [
+      "[data-navigation-stop] > article > div > div > div[dir='auto'].text-lead.text-primary.whitespace-pre-wrap a[href]",
+      "[data-navigation-stop] > article > div > div > div > div[dir='auto'].text-body.text-primary.whitespace-pre-wrap a[href]",
+      "[data-navigation-stop] > article > article > div > div > div > div[dir='auto'].text-body.text-primary.whitespace-pre-wrap a[href]",
+      "[data-slot='embedded-tweet-frame'] article div[dir='auto'].text-body.text-primary.whitespace-pre-wrap a[href]"
+    ],
+    "likePreSelectors.add": [
+      "[data-testid=tweetText] *",
+      "[data-testid=longformRichTextComponent] .longform-unstyled span[data-text]",
+      "[data-navigation-stop] > article > div > div > div[dir='auto'].text-lead.text-primary.whitespace-pre-wrap",
+      "[data-navigation-stop] > article > div > div > div > div[dir='auto'].text-body.text-primary.whitespace-pre-wrap",
+      "[data-navigation-stop] > article > article > div > div > div > div[dir='auto'].text-body.text-primary.whitespace-pre-wrap",
+      "[data-slot='embedded-tweet-frame'] article div[dir='auto'].text-body.text-primary.whitespace-pre-wrap"
+    ],
+    "excludeSelectorsRegexes.add": {
+      "[data-testid=tweetText] span": [
+        "^[0-9a-zA-Z]{30,}$"
+      ]
+    },
+    "injectedCss.add": [
+      "[data-testid='card.layoutLarge.detail'] > div:nth-child(2) {-webkit-line-clamp: unset!important;}",
+      "[data-testid='card.layoutSmall.detail'] > div:nth-child(2) {-webkit-line-clamp: unset!important;}",
+      "[data-testid='tweetText'],[style*='-webkit-line-clamp'] {-webkit-line-clamp: unset!important;}",
+      "[role=dialog] [style*='webkit-line-clamp'] {-webkit-line-clamp: unset!important;}",
+      ".css-9pa8cd.imt-img {top: 50%!important;left: 50%!important;transform: translate(-50%, -50%)!important;position:absolute!important;height:unset!important;object-fit: cover !important;}"
+    ],
+    "darkModeRule": {
+      "element": "html",
+      "selectors": [
+        "[style*='color-scheme: dark']"
+      ]
+    },
+    "subtitleRule.add": {
+      "multipleVideoContainerSelector": ":is([data-testid='videoComponent'], div.relative.isolate:has(> video):has(button[class~='lg:hidden']):has(button[class~='max-lg:hidden']):not([data-testid='videoComponent'] *))",
+      "quickButtonRule": {
+        "appendSelector": "button[aria-label=\"Video Settings\"],button[aria-label=\"视频设置\"]<-parent<-parent<-parent",
+        "insertBeforeSelector": "button[aria-label=\"Video Settings\"],button[aria-label=\"视频设置\"]<-parent<-parent",
+        "injectCSS": ":host { display: flex !important; align-items: center !important; justify-content: center !important; width: 36px !important; height: 36px !important; } .imt-quick-subtitle-button { margin: 0 !important; justify-content: center; width: 36px; } .logo,.logo svg { height: 18px !important; width: 18px !important; }",
+        "injectedGlobalCSS": "[data-testid=\"videoComponent\"] [style*=\"will-change: opacity\"]:has(#immersive-translatequick-button), [data-testid=\"videoComponent\"] [style*=\"will-change:opacity\"]:has(#immersive-translatequick-button) { will-change: auto !important; }"
+      },
+      "quickButtonRules": [
+        {
+          "appendSelector": "button[data-testid=\"captions\"]<-parent<-parent",
+          "injectCSS": ".imt-quick-subtitle-pop-content { transform: translateX(17px) !important; } .logo,.logo svg { height: 18px !important; width: 18px !important;} .imt-quick-subtitle-ai-subtitle-tip {transform: unset !important;}",
+          "injectedGlobalCSS": "[data-testid=\"videoComponent\"] [style*=\"will-change: opacity\"]:has(#immersive-translatequick-button), [data-testid=\"videoComponent\"] [style*=\"will-change:opacity\"]:has(#immersive-translatequick-button) { will-change: auto !important; }"
+        },
+        {
+          "appendSelector": "button[aria-label=\"Video Settings\"],button[aria-label=\"视频设置\"]<-parent<-parent<-parent",
+          "insertBeforeSelector": "button[aria-label=\"Video Settings\"],button[aria-label=\"视频设置\"]<-parent<-parent",
+          "injectCSS": ":host { display: flex !important; align-items: center !important; justify-content: center !important; width: 36px !important; height: 36px !important; } .imt-quick-subtitle-button { margin: 0 !important; justify-content: center; width: 36px; } .logo,.logo svg { height: 18px !important; width: 18px !important; }",
+          "injectedGlobalCSS": "[data-testid=\"videoComponent\"] [style*=\"will-change: opacity\"]:has(#immersive-translatequick-button), [data-testid=\"videoComponent\"] [style*=\"will-change:opacity\"]:has(#immersive-translatequick-button) { will-change: auto !important; }"
+        },
+        {
+          "appendSelector": "div<-[data-testid*=\"cellInnerDiv-tweet\"]->[data-testid*=\"immersive-tweet-ui-content-container\"] button[role=\"button\"]<-parent",
+          "insertBeforeSelector": "div<-[data-testid*=\"cellInnerDiv-tweet\"]->[data-testid*=\"immersive-tweet-ui-content-container\"] button[role=\"button\"]",
+          "injectCSS": ".imt-quick-subtitle-button { margin: 0 6px !important; } .imt-quick-subtitle-pop-content { transform: unset !important; } .logo,.logo svg { height: 24px !important; width: 24px !important;}"
+        }
+      ],
+      "attachRule": {
+        "appendSelector": "video<-parent",
+        "isDelay": true,
+        "injectedCSS": [
+          ".imt-caption-window {margin-bottom: 0; bottom: 2%; user-select:text; -webkit-user-select:text;}",
+          ".imt-caption-window {width: 90%;}",
+          ".imt-caption-container {z-index: unset;}"
+        ],
+        "injectedGlobalCSS": [
+          ".r-1peqgm7 #immersive-translate-caption-window {bottom: 60px;}",
+          "[data-testid=\"videoComponent\"]:hover #immersive-translate-caption-window {bottom: 60px;}",
+          "[data-testid=\"videoComponent\"]:focus-within #immersive-translate-caption-window {bottom: 60px;}",
+          "[data-testid=\"modalContainer\"] #immersive-translate-caption-window {bottom: unset !important; height: 180px !important;}"
+        ]
+      }
+    }
+  }
+]

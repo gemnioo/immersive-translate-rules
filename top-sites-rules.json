@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "wikipedia",
+    "additionalExcludeSelectors.add": [
+      ".lazy-image-placeholder"
+    ],
+    "injectedCss.add": [
+      ".mwe-popups-extract {max-height:unset!important;height:unset!important;}",
+      ".immersive-translate-target-wrapper {content-visibility:auto;}"
+    ],
+    "matches": [
+      "*.wikipedia.org"
+    ]
+  },
+  {
+    "id": "twitter",
+    "additionalExcludeSelectors.add": [
+      "[aria-describedby][role=button]",
+      "header",
+      "[data-testid='radioGroupplayback_rate'] div",
+      "[data-testid='userFollowIndicator']",
+      "[class='css-901oao r-14j79pv r-37j5jr r-n6v787 r-16dba41 r-1cwl3u0 r-bcqeeo r-qvutc0']",
+      "[class='css-175oi2r r-1wbh5a2 r-dnmrzs']",
+      "[aria-label=Grok] button",
+      "[aria-label=Grok] [style*='rgb(89, 93, 98)']",
+      "[aria-label=Grok] .r-uho16t",
+      "[data-testid=User-Name],[data-testid=UserProfileHeader_Items]",
+      "[data-testid=socialContext]",
+      "[data-testid=tweet-text-show-more-link]",
+      "[aria-label=Grok] [class='css-175oi2r r-1habvwh r-vqp9x9 r-1q9bdsx r-1loqt21 r-9njtsq r-1wtj0ep r-nsbfu8 r-xbdcod r-13c7hvr'] > div:last-child",
+      "[role='tab']",
+      "[data-testid=hoverCardParent] [role=menuitem]",
+      "[data-testid=sidebarColumn]",
+      "h2[role=heading]",
+      "[class='css-175oi2r r-1awozwy r-18u37iz r-1wtj0ep r-6gpygo'],[class='css-175oi2r r-1d09ksm r-18u37iz r-1wbh5a2 r-1471scf'],[class='css-175oi2r r-1kbdv8c r-18u37iz r-1wtj0ep r-1ye8kvj r-1s2bzr4']",
+      ".imt-caption-container *",
+      "[data-testid=videoComponent]",
+      "button[class~='text-brand'][class~='hover:underline']"
+    ],
+    "additionalStayOriginalSelectors.add": [
+      "[data-navigation-stop] > article > div > div > div[dir='auto'].text-lead.text-primary.whitespace-pre-wrap a[href]",
+      "[data-navigation-stop] > article > div > div > div > div[dir='auto'].text-body.text-primary.whitespace-pre-wrap a[href]",
+      "[data-navigation-stop] > article > article > div > div > div > div[dir='auto'].text-body.text-primary.whitespace-pre-wrap a[href]",
+      "[data-slot='embedded-tweet-frame'] article div[dir='auto'].text-body.text-primary.whitespace-pre-wrap a[href]"
+    ],
+    "darkModeRule.add": {
+      "selectors": [
+        "[style*='color-scheme: dark']"
+      ]
+    },
+    "excludeMatches.add": [
+      "twitter.com/i/premium_sign_up",
+      "twitter.com/settings/subscription",
+      "twitter.com/jobs/*",
+      "x.com/i/premium_sign_up",
+      "x.com/settings/subscription",
+      "x.com/settings/account",
+      "x.com/jobs/*",
+      "x.com/*/tos*",
+      "x.com/*/privacy*",
+      "x.com/account/access*",
+      "x.com/i/account_analytics*",
+      "x.com/i/chat*",
+      "x.com/settings*"
+    ],
+    "excludeMatches.remove": [
+      "https://twitter.com/i/premium_sign_up",
+      "https://twitter.com/settings/subscription",
+      "https://twitter.com/jobs/*",
+      "https://x.com/i/premium_sign_up",
+      "https://x.com/settings/subscription",
+      "https://x.com/settings/account",
+      "https://x.com/jobs/*",
+      "https://x.com/*/tos*",
+      "https://x.com/*/privacy*",
+      "https://x.com/account/access*"
+    ],
+    "excludeSelectors.add": [
+      "[default-translate]"
+    ],
+    "excludeSelectors.remove": [
+      "[aria-describedby][role=button]",
+      "header",
+      "[data-testid='radioGroupplayback_rate'] div",
+      "[data-testid='userFollowIndicator']",
+      "[class='css-901oao r-14j79pv r-37j5jr r-n6v787 r-16dba41 r-1cwl3u0 r-bcqeeo r-qvutc0']",
+      "[class='css-175oi2r r-1wbh5a2 r-dnmrzs']",
+      "[aria-label=Grok] button",
+      "[aria-label=Grok] [style*='rgb(89, 93, 98)']",
+      "[aria-label=Grok] .r-uho16t",
+      "time",
+      "[data-testid=User-Name]",
+      "[data-testid=socialContext]",
+      "[data-testid=tweet-text-show-more-link]",
+      "[aria-label=Grok] [class='css-175oi2r r-1habvwh r-vqp9x9 r-1q9bdsx r-1loqt21 r-9njtsq r-1wtj0ep r-nsbfu8 r-xbdcod r-13c7hvr'] > div:last-child"
+    ],
+    "excludeSelectorsRegexes.add": {
+      "[data-testid=tweetText] span": [
+        "^[0-9a-zA-Z]{30,}$"
+      ]
+    },
+    "globalStyles.remove": {
+      "[data-testid='card.layoutLarge.detail'] > div:nth-child(2)": true,
+      "[data-testid='card.layoutSmall.detail'] > div:nth-child(2)": true,
+      "[data-testid='tweetText'],[style*='-webkit-line-clamp']": true,
+      "[role=dialog] [style*='webkit-line-clamp']": true
+    },
+    "injectedCss.add": [
+      "[data-testid='card.layoutLarge.detail'] > div:nth-child(2) {-webkit-line-clamp: unset!important;}",
+      "[data-testid='card.layoutSmall.detail'] > div:nth-child(2) {-webkit-line-clamp: unset!important;}",
+      "[data-testid='tweetText'],[style*='-webkit-line-clamp'] {-webkit-line-clamp: unset!important;}",
+      "[role=dialog] [style*='webkit-line-clamp'] {-webkit-line-clamp: unset!important;}",
+      ".css-9pa8cd.imt-img {top: 50%!important;left: 50%!important;transform: translate(-50%, -50%)!important;position:absolute!important;height:unset!important;object-fit: cover !important;}"
+    ],
+    "injectedCss.remove": [
+      ".imt-img { object-fit: cover !important; }"
+    ],
+    "likePreSelectors.add": [
+      "[data-testid=tweetText] *",
+      "[data-testid=longformRichTextComponent] .longform-unstyled span[data-text]",
+      "[data-navigation-stop] > article > div > div > div[dir='auto'].text-lead.text-primary.whitespace-pre-wrap",
+      "[data-navigation-stop] > article > div > div > div > div[dir='auto'].text-body.text-primary.whitespace-pre-wrap",
+      "[data-navigation-stop] > article > article > div > div > div > div[dir='auto'].text-body.text-primary.whitespace-pre-wrap",
+      "[data-slot='embedded-tweet-frame'] article div[dir='auto'].text-body.text-primary.whitespace-pre-wrap"
+    ],
+    "matches": [
+      "twitter.com",
+      "mobile.twitter.com",
+      "tweetdeck.twitter.com",
+      "pro.twitter.com",
+      "platform.twitter.com/embed*",
+      "x.com",
+      "mobile.x.com",
+      "tweetdeck.x.com",
+      "pro.x.com",
+      "platform.x.com/embed*"
+    ],
+    "mutationExcludeSelectors.add": [
+      "div[dir='auto'].text-body.text-primary.whitespace-pre-wrap *"
+    ],
+    "rich.additionalStayOriginalSelectors.remove": [
+      "[data-testid='tweetText'] a",
+      "[data-testid='UserDescription'] a",
+      "[data-testid='HoverCard'] a",
+      "[data-testid='UserCell'] a",
+      "[data-testid='birdwatch-pivot'] a"
+    ],
+    "selectors.add": [
+      "[data-testid='tweetText']",
+      "[data-testid='tweet'] .css-175oi2r span",
+      "[data-base-ui-portal] > [data-open][data-side][role='presentation'] > [data-open][data-base-ui-focusable] .line-clamp-3[dir=auto]",
+      "[data-testid='UserCell'] [class='css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3']",
+      "[data-testid='inlinePrompt']",
+      "[data-testid=primaryColumn] [class='css-175oi2r r-kzbkwu r-3pj75a'] > div > span[class='css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3']",
+      "[style*='-webkit-line-clamp']",
+      "[class='css-g5y9jx r-16y2uox r-1wbh5a2 r-1habvwh'] .css-g5y9jx [data-testid=primaryColumn] [aria-label*='Grok'] [class='css-g5y9jx r-1awozwy r-16lk18l r-13qz1uu'] [class='css-146c3p1 r-bcqeeo r-1ttztb7 r-qvutc0 r-37j5jr r-rjixqe r-16dba41 r-imh66m']",
+      "[class='css-g5y9jx r-16y2uox r-1wbh5a2 r-1habvwh'] .css-g5y9jx [data-testid=primaryColumn] [aria-label*='Grok'] [class='css-146c3p1 r-bcqeeo r-1ttztb7 r-qvutc0 r-37j5jr r-16dba41 r-imh66m r-1kt6imw r-dnmrzs']",
+      "span[class='css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3 r-n6v787 r-1cwl3u0']",
+      ".font-chirp.text-body.font-normal",
+      "article h1,article .x-article-body",
+      "[data-navigation-stop] > article > div > div > div[dir='auto'].text-lead.text-primary.whitespace-pre-wrap",
+      "[data-navigation-stop] > article > div > div > div > div[dir='auto'].text-body.text-primary.whitespace-pre-wrap",
+      "[data-navigation-stop] > article > article > div > div > div > div[dir='auto'].text-body.text-primary.whitespace-pre-wrap",
+      "[data-slot='embedded-tweet-frame'] article div[dir='auto'].text-body.text-primary.whitespace-pre-wrap"
+    ],
+    "selectors.remove": [
+      "[data-testid=\"tweetText\"]",
+      "[role=dialog]"
+    ],
+    "subtitleRule.add": {
+      "liveSubtitleRule": {
+        "containerSelector": ".r-13awgt0.r-1pi2tsx.r-13qz1uu > [role='listbox']",
+        "reportSelector": ".r-1awozwy.r-173mn98.r-1mf7evn.r-7e3msg, .r-1awozwy.r-173mn98.r-1y6u10y.r-1rtiivn",
+        "textSelectors": [
+          ".r-13awgt0.r-1pi2tsx.r-13qz1uu > [role='listbox'] .r-13awgt0.r-1lzbym2  > [dir=\"ltr\"] > span"
+        ],
+        "mutationChangeDelay": 1000
+      },
+      "multipleVideoContainerSelector": ":is([data-testid='videoComponent'], div.relative.isolate:has(> video):has(button[class~='lg:hidden']):has(button[class~='max-lg:hidden']):not([data-testid='videoComponent'] *))",
+      "quickButtonRule": {
+        "appendSelector": "button[aria-label=\"Video Settings\"],button[aria-label=\"视频设置\"]<-parent<-parent<-parent",
+        "insertBeforeSelector": "button[aria-label=\"Video Settings\"],button[aria-label=\"视频设置\"]<-parent<-parent",
+        "injectCSS": ":host { display: flex !important; align-items: center !important; justify-content: center !important; width: 36px !important; height: 36px !important; } .imt-quick-subtitle-button { margin: 0 !important; justify-content: center; width: 36px; } .logo,.logo svg { height: 18px !important; width: 18px !important; }",
+        "injectedGlobalCSS": "[data-testid=\"videoComponent\"] [style*=\"will-change: opacity\"]:has(#immersive-translatequick-button), [data-testid=\"videoComponent\"] [style*=\"will-change:opacity\"]:has(#immersive-translatequick-button) { will-change: auto !important; }"
+      },
+      "aiSubtitle": {
+        "enable": true,
+        "urlRegex": [
+          "^https://(?:[^/]+\\.)?(?:x|twitter)\\.com/(?!i/broadcasts(?:/|$)).*$"
+        ]
+      },
+      "attachRule": {
+        "appendSelector": "video<-parent",
+        "isDelay": true,
+        "injectedCSS": [
+          ".imt-caption-window {margin-bottom: 0; bottom: 2%; user-select:text; -webkit-user-select:text;}",
+          ".imt-caption-window {width: 90%;}",
+          ".imt-caption-container {z-index: unset;}"
+        ],
+        "injectedGlobalCSS": [
+          ".r-1peqgm7 #immersive-translate-caption-window {bottom: 60px;}",
+          "[data-testid=\"videoComponent\"]:hover #immersive-translate-caption-window {bottom: 60px;}",
+          "[data-testid=\"videoComponent\"]:focus-within #immersive-translate-caption-window {bottom: 60px;}",
+          "[data-testid=\"modalContainer\"] #immersive-translate-caption-window {bottom: unset !important; height: 180px !important;}"
+        ]
+      },
+      "quickButtonRules": [
+        {
+          "appendSelector": "button[data-testid=\"captions\"]<-parent<-parent",
+          "injectCSS": ".imt-quick-subtitle-pop-content { transform: translateX(17px) !important; } .logo,.logo svg { height: 18px !important; width: 18px !important;}, .logo svg { margin-top: 2px !important; } .imt-quick-subtitle-ai-subtitle-tip {transform: unset !important;} ",
+          "injectedGlobalCSS": "[data-testid=\"videoComponent\"] [style*=\"will-change: opacity\"]:has(#immersive-translatequick-button), [data-testid=\"videoComponent\"] [style*=\"will-change:opacity\"]:has(#immersive-translatequick-button) { will-change: auto !important; }"
+        },
+        {
+          "appendSelector": "button[aria-label=\"Video Settings\"],button[aria-label=\"视频设置\"]<-parent<-parent<-parent",
+          "insertBeforeSelector": "button[aria-label=\"Video Settings\"],button[aria-label=\"视频设置\"]<-parent<-parent",
+          "injectCSS": ":host { display: flex !important; align-items: center !important; justify-content: center !important; width: 36px !important; height: 36px !important; } .imt-quick-subtitle-button { margin: 0 !important; justify-content: center; width: 36px; } .logo,.logo svg { height: 18px !important; width: 18px !important; } .imt-quick-subtitle-ai-subtitle-tip { transform: unset !important; }",
+          "injectedGlobalCSS": "[data-testid=\"videoComponent\"] [style*=\"will-change: opacity\"]:has(#immersive-translatequick-button), [data-testid=\"videoComponent\"] [style*=\"will-change:opacity\"]:has(#immersive-translatequick-button) { will-change: auto !important; }"
+        },
+        {
+          "appendSelector": "div[style*=\"transition-property: opacity, height\"] > div.r-6koalj > div.r-1wtj0ep > div.r-18u37iz:last-child",
+          "injectCSS": ":host { display: flex !important; align-items: center !important; justify-content: center !important; width: 36px !important; height: 36px !important; } .imt-quick-subtitle-button { margin: 0 !important; justify-content: center; width: 36px; } .logo,.logo svg { height: 18px !important; width: 18px !important; } .imt-quick-subtitle-ai-subtitle-tip { transform: unset !important; }",
+          "injectedGlobalCSS": "[data-testid=\"videoComponent\"] [style*=\"will-change: opacity\"]:has(#immersive-translatequick-button), [data-testid=\"videoComponent\"] [style*=\"will-change:opacity\"]:has(#immersive-translatequick-button) { will-change: auto !important; }"
+        },
+        {
+          "appendSelector": "div<-[data-testid*=\"cellInnerDiv-tweet\"]->[data-testid*=\"immersive-tweet-ui-content-container\"] button[role=\"button\"]<-parent",
+          "insertBeforeSelector": "div<-[data-testid*=\"cellInnerDiv-tweet\"]->[data-testid*=\"immersive-tweet-ui-content-container\"] button[role=\"button\"]",
+          "injectCSS": ".imt-quick-subtitle-button { margin: 0 6px !important; } .imt-quick-subtitle-pop-content { transform: translateY(calc(65%)) !important; right: 35px;  } .logo,.logo svg { height: 24px !important; width: 24px !important;}, .logo svg { margin-top: 2px !important; } .imt-quick-subtitle-ai-subtitle-tip {transform: unset !important; right: 35px; top: 0} ",
+          "injectedGlobalCSS": "[data-testid=\"videoComponent\"] [style*=\"will-change: opacity\"]:has(#immersive-translatequick-button), [data-testid=\"videoComponent\"] [style*=\"will-change:opacity\"]:has(#immersive-translatequick-button) { will-change: auto !important; }"
+        },
+        {
+          "appendSelector": ":scope:not([data-testid='videoComponent']) [class~='group/controls'] .justify-between > .shrink-0.items-center",
+          "injectCSS": ":host { display: block !important; } .imt-quick-subtitle-button { width: 36px; height: 36px; margin: 0; justify-content: center; } .logo, .logo svg { width: 18px !important; height: 18px !important; } .imt-quick-subtitle-ai-subtitle-tip { transform: none; }"
+        }
+      ]
+    },
+    "visibleObserverScreens": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "zoom-asu",
+    "subtitleRule.add": {
+      "attachRule": {
+        "appendSelector": ".video-js",
+        "injectedCSS": [
+          ".imt-caption-container {z-index:10;}",
+          ".imt-cue {font-size: 16px !important;}",
+          ".vjs-text-track-cue {display:none !important;}",
+          ".imt-caption-window {width: 90%;}"
+        ]
+      }
+    },
+    "subtitleRule.remove": {
+      "subsrtFormat": true
+    }
+  },
+  {
+    "id": "zoom",
+    "subtitleRule.add": {
+      "liveSubtitleRule": {
+        "containerSelector": ".live-transcription-subtitle__box",
+        "textSelectors": [
+          "#live-transcription-subtitle",
+          ".live-transcription-subtitle"
+        ],
+        "reportSelector": ".meeting-client-inner",
+        "mutationChangeDelay": 1000,
+        "enableTriggerTranslate": true,
+        "preventRemoval": true
+      }
+    },
+    "toastErrorMinTimes": 2
+  },
+  {
+    "id": "team",
+    "excludeSelectors.add": [
+      ".fui-ChatMessageCompact__author"
+    ],
+    "matches": [
+      "teams.live.com",
+      "teams.microsoft.com",
+      "teams.cloud.microsoft"
+    ],
+    "stayOriginalSelectors.add": [
+      "span[title][style='min-width: 20px; height: 20px;']"
+    ],
+    "subtitleRule.add": {
+      "liveSubtitleRule": {
+        "containerSelector": "div[data-tid=\"closed-caption-v2-virtual-list-content\"] > .ui-box",
+        "textContentSelector": "[data-tid='closed-caption-text']",
+        "textSelectors": [
+          "[data-tid='closed-caption-text']"
+        ],
+        "reportSelector": "[data-tid='closed-captions-renderer']",
+        "mutationChangeDelay": 1000,
+        "enableTriggerTranslate": true,
+        "preventRemoval": true
+      }
+    },
+    "toastErrorMinTimes": 2
+  },
+  {
+    "id": "googleMeet",
+    "toastErrorMinTimes": 2
+  },
+  {
+    "id": "tv.apple",
+    "subtitleRule.add": {
+      "type": "text_track_dynamic",
+      "videoSelector": "video",
+      "videoPlayerSelector": "video",
+      "quickButtonRule": {
+        "appendSelector": ".video-player__controls",
+        "injectCSS": ".imt-quick-subtitle-pop-content {max-height: 150px !important; right: 50px !important;}"
+      },
+      "attachRule": {
+        "appendSelector": ".video-player__video-container",
+        "injectedCSS": [
+          ".imt-caption-container {bottom: 15%;}"
+        ]
+      }
+    },
+    "matches": "tv.apple.com"
+  },
+  {
+    "id": "threads",
+    "excludeSelectors.add": [
+      ".xpvyfi4.x1xdureb.x1agbcgv,.xqcrz7y.x1xdureb.x1agbcgv",
+      ".x6s0dn4.x78zum5.xl56j7k.xezivpi",
+      ".x6s0dn4.xfex06f.x78zum5.xl56j7k",
+      ".x78zum5.xdt5ytf.x1iyjqo2.xl56j7k.x1r0jzty"
+    ],
+    "excludeSelectors.remove": [
+      ".x6s0dn4.x78zum5",
+      ".xpvyfi4.x1xdureb.x1agbcgv"
+    ],
+    "matches": [
+      "www.threads.net",
+      "www.threads.com"
+    ]
+  },
+  {
+    "id": "appleDeveloper",
+    "excludeSelectors.add": [
+      ".vue-recycle-scroller"
+    ],
+    "matches": [
+      "developer.apple.com/documentation/*"
+    ]
+  },
+  {
+    "id": "oldReddit"
+  },
+  {
+    "id": "redditList",
+    "selectors.add": [
+      ".pt-md"
+    ],
+    "subtitleRule.add": {
+      "hookType": "fetch",
+      "type": "subsrt",
+      "subtitleUrlRegExp": ".*\\.(vtt)",
+      "quickButtonRule": {
+        "ccEnableSelector": "shreddit-player-2 -> shreddit-media-ui -> [aria-label='Toggle captions']",
+        "appendSelector": "shreddit-player-2 -> shreddit-media-ui -> .disappearing-controls",
+        "injectCSS": ".imt-quick-subtitle-pop-content {max-height: unset!important;width:fit-content;right:32px;}"
+      }
+    }
+  },
+  {
+    "id": "reddit",
+    "excludeMatches.add": [
+      "https://www.reddit.com/message/sent/*"
+    ],
+    "matches": [
+      "www.reddit.com"
+    ],
+    "selectors.add": [
+      "#response-container",
+      "#streaming-response",
+      "[noun='recommendation']",
+      "#subgrid-container h1, #subgrid-container h2",
+      ".i18n-subreddit-description",
+      "#streaming-response",
+      "#response-container_streaming",
+      "search-telemetry-tracker > a.text-neutral-content-strong",
+      "span[data-testid='guides-title']",
+      ".rendererd-rtjson > p",
+      "community-recommendation p"
+    ],
+    "subtitleRule.add": {
+      "hookType": "fetch",
+      "type": "subsrt",
+      "subtitleUrlRegExp": ".*\\.(vtt)",
+      "quickButtonRule": {
+        "ccEnableSelector": "shreddit-player-2 -> shreddit-media-ui -> [aria-label='Toggle captions']",
+        "appendSelector": "shreddit-player-2 -> shreddit-media-ui -> .disappearing-controls",
+        "injectCSS": ".imt-quick-subtitle-pop-content {max-height: unset!important;width:fit-content;right:32px;}"
+      }
+    }
+  },
+  {
+    "id": "github",
+    "additionalExcludeSelectors.add": [
+      ".author,.assignee",
+      ".blob-code",
+      ".timeline-comment-header",
+      ".review-thread-reply",
+      ".codeRepository",
+      "[title='Label: Private']",
+      "[aria-label*='language']:not(li:has([data-testid='issue-listitem-title-link']))",
+      ".js-suggested-changes-blob.diff-view",
+      "h1[data-component=PH_Title] span[class*='issueNumberText']",
+      "[data-testid=list-row-repo-name-and-number]"
+    ],
+    "additionalExcludeSelectors.remove": [
+      "[class*='OverviewContent-module__Box']"
+    ],
+    "excludeMatches.add": [
+      "https://github.com/marketplace",
+      "https://github.com/github-copilot*",
+      "https://github.com/collections*",
+      "https://github.com/resources/events*",
+      "https://github.com/pricing*"
+    ],
+    "extraBlockSelectors.add": [
+      "bdi"
+    ],
+    "injectedCss.add": [
+      "[class*='GridCard-module__description'] {-webkit-line-clamp: unset;}"
+    ],
+    "isTransformPreTagNewLine": true,
+    "matches": [
+      "github.com"
+    ],
+    "preTranslateLimiter.add": {
+      "side.selectors": [
+        "aside.feed-right-sidebar",
+        "aside[aria-labelledby*='copilot-navigation']",
+        "[data-testid*='facets-pane']"
+      ]
+    },
+    "selectors.add": [
+      ".js-notice h2, .js-notice p",
+      "html:has(> head > meta[name='route-pattern'][content='/']) body.logged-in #dashboard .news react-partial h2[class^='title___']",
+      ".TimelineItem-body a span, .TimelineItem-body a div, .TimelineItem-body form span, .TimelineItem-body form div",
+      "main a[href^='/topics/'] > p",
+      "main div[class^='QuickSetupBox-module_'][class$='_QuickSetup'] > div[class^='QuickSetupBox-module_'][class*='_Header'] > :is(h3, p)",
+      "main div[class^='QuickSetupBox-module_'][class$='_QuickSetup'] div[class^='GitCommandsBlock-module_'][class$='_CommandRow'] > h3",
+      "[data-testid='issue-listitem-title-link']",
+      "[class^=OverviewContent] [class*=DirectoryRichtextContent]",
+      "[id^=pullrequestreview]",
+      "[class^='ChatMessage']",
+      "a[data-hovercard-type='issue']",
+      "[class*=prc-FormControl] > [class*=prc-Text], [class*=prc-FormControl] [class*=prc-FormControl-LabelContainer] [class*=prc-Text]",
+      "[data-testid='beginners-playlist-section']",
+      "[data-testid='getting-started-checklist-section']",
+      "[data-testid='docs-section']",
+      "[data-testid='recommendations-section']",
+      ".Layout-main react-partial pre",
+      ".feed-item-content section[data-view-component] [class='flex-1 d-flex flex-column'] div:nth-child(2)",
+      "#org-new-form",
+      ".trial-info-large",
+      ".dfd-trial__container-form",
+      "dialog-helper",
+      ".blankslate-heading",
+      "main .blankslate.blankslate-narrow > h3",
+      "main .blankslate.blankslate-narrow > p",
+      ".activity-overview-box",
+      "#spaces-list",
+      "[class*='ContentView-module__serviceDescription']",
+      ".BannerDescription",
+      "copilot-user-settings",
+      "h2:has(~ copilot-user-settings)",
+      "div:has(~ copilot-user-settings)",
+      "[class='f4 color-fg-muted col-md-6 mx-auto']",
+      "[class='col-lg-9 position-relative pr-lg-5 mb-6 mr-lg-5']",
+      "[class*='IssueIndexPage-module__middlePaneGrid'] div[class='p-4 text-center rounded-2 border color-border-muted']",
+      "[class*='ModelsPlaygroundRoute-module__playgroundContainer']",
+      "article [class='f6 color-fg-muted mt-1']"
+    ],
+    "selectors.remove": [
+      ".TimelineItem-body > .Link--primary"
+    ],
+    "stayOriginalSelectors.add": [
+      ".markdown-body a[data-hovercard-type]"
+    ]
+  },
+  {
+    "id": "mfacebook",
+    "injectedCss.add": [
+      ".native-text.rslh {line-height:unset!important;}"
+    ],
+    "injectedCss.remove": [
+      ".immersive-translate-target-wrapper[dir='rtl'] {text-align: right;}",
+      ".immersive-translate-target-wrapper[dir='rtl'] [data-immersive-translate-class-bak*='block-wrapper'] {display:block;}",
+      ".immersive-translate-target-wrapper {word-break:break-word; user-select:text;}",
+      "[imt-state=\"translation\"] .immersive-translate-target-wrapper[dir='rtl'] {display:inline-block;}",
+      "[dir='rtl'] .immersive-translate-target-wrapper:not([dir]) {text-align:left;}",
+      "[imt-state=dual] .immersive-translate-target-translation-block-wrapper-theme-dividingLine::before {display:block;}",
+      "[imt-trans-position=before] .immersive-translate-target-translation-block-wrapper {display:block!important;}"
+    ],
+    "matches": [
+      "m.facebook.com"
+    ]
+  },
+  {
+    "id": "facebook",
+    "excludeMatches.add": [
+      "www.facebook.com/business/*",
+      "business.facebook.com/*",
+      "www.facebook.com/help*",
+      "www.facebook.com/settings*",
+      "www.facebook.com/ads/library/*",
+      "developers.facebook.com/*",
+      "www.facebook.com/v20.0/plugins/*",
+      "www.facebook.com/support*",
+      "www.facebook.com/terms*",
+      "www.facebook.com/privacy*"
+    ],
+    "excludeMatches.remove": [
+      "https://www.facebook.com/business/*",
+      "https://business.facebook.com/*",
+      "https://www.facebook.com/help*",
+      "https://www.facebook.com/ads/library/*",
+      "https://developers.facebook.com/*",
+      "https://www.facebook.com/v20.0/plugins/*"
+    ],
+    "excludeSelectors.add": [
+      "object[type='nested/pressable']",
+      "[data-ad-rendering-role=profile_name]"
+    ],
+    "injectedCss.add": [
+      ".native-text.rslh {line-height:unset!important;}"
+    ],
+    "matches": [
+      "*.facebook.com"
+    ],
+    "selectors.add": [
+      ".fb_content.clearfix",
+      "[role='main']",
+      "[role='region']",
+      "[role='presentation']",
+      "form#platformDialogForm"
+    ]
+  },
+  {
+    "id": "facebookBusinessInbox",
+    "inputConfig.add": {},
+    "matches": "business.facebook.com/latest/inbox*"
+  },
+  {
+    "id": "facebookV20VideoPlugin",
+    "matches": [
+      "www.facebook.com/v20.0/plugins/*"
+    ],
+    "subtitleRule.add": {
+      "attachRule": {
+        "appendSelector": "._53j5._37u6._9kkd",
+        "injectedGlobalCSS": [
+          "._30vn._30vp._5z68 {display: none!important;} "
+        ],
+        "injectedCSS": [
+          ".imt-caption-window {width: 90%;}"
+        ]
+      }
+    },
+    "subtitleRule.remove": {
+      "subsrtFormat": true
+    }
+  },
+  {
+    "id": "youtubeMobile",
+    "advanceMergeConfig": [
+      {
+        "condition": "platform==imtAndroid",
+        "advanceConfig": {
+          "generalRule": {
+            "subtitleRule.add": {
+              "subtitleButtonSelector": ".ytmClosedCaptioningButtonButton"
+            }
+          }
+        }
+      },
+      {
+        "condition": "platform==imtAndroid || platform==imtIOSNew || platform==imtIOS",
+        "advanceConfig": {
+          "generalRule": {
+            "subtitleRule.add": {
+              "quickButtonRules": []
+            }
+          }
+        }
+      }
+    ],
+    "globalStyles.remove": {
+      ".comment-text": true,
+      ".media-item-headline": true
+    },
+    "injectedCss.add": [
+      ".shortsLockupViewModelHostMetadataTitle,h4.compact-media-item-headline {max-height:unset !important;line-clamp:unset !important;overflow:unset !important;-webkit-line-clamp:unset !important;}",
+      ".comment-text {max-height:unset;}",
+      ".details,.subhead,.video-card-title,.media-item-headline {max-height:unset!important;-webkit-line-clamp:unset!important;}",
+      "truncated-text-content {max-height: unset !important;}"
+    ],
+    "injectedCss.remove": [
+      "h4.compact-media-item-headline {max-height:unset !important;line-clamp:unset !important;overflow:unset !important;-webkit-line-clamp:unset !important;}"
+    ],
+    "selectors.add": [
+      ".shortsLockupViewModelHostMetadataTitle",
+      ".YtmCommentRendererText",
+      ".ytAttributedStringHost"
+    ],
+    "subtitleRule.add": {
+      "subtitleUrlRegExp": "(/api/timedtext)",
+      "injectedCss": [
+        "#player-shorts-container .ytp-caption-window-bottom {top: 40px; bottom: unset!important;}",
+        ".ytwPlayerTopControlsHost {position: relative; z-index: 1001;}"
+      ],
+      "attachRule": {
+        "appendSelector": "#player-container-id",
+        "showSupportTips": false,
+        "injectedCSS": [
+          ".imt-caption-container {z-index:1;}",
+          ".imt-caption-window {margin-bottom: 0; bottom: 2%; user-select:text; -webkit-user-select:text;}",
+          ".imt-caption-window {width: 90%;}"
+        ],
+        "injectedGlobalCSS": [
+          ".caption-window {display: none;} ",
+          ".page-shorts #immersive-translate-caption-window { height: 180px;}",
+          ".prevent-controls-collision {z-index: 0 !important;}",
+          ".ytPlayerProgressBarDragContainer, .player-controls-middle, .player-controls-middle-core-buttons {z-index: 1000 !important;}"
+        ]
+      },
+      "quickButtonRule": {
+        "appendSelector": ".player-controls-top",
+        "injectCSS": ".logo,.logo svg { height: 20px !important; width: 20px !important;} .imt-quick-subtitle-pop-content {bottom: unset !important; top: 40px !important;}",
+        "injectedGlobalCSS": ".player-controls-top.with-video-details { z-index: 10; }"
+      },
+      "quickButtonRules": [
+        {
+          "appendSelector": ".mobile-topbar-header-content",
+          "insertBeforeSelector": ".icon-button",
+          "urlPattern": [
+            "m.youtube.com/shorts*"
+          ],
+          "injectCSS": ".imt-quick-subtitle-pop-content { top: 44px; bottom: unset; transform: translateX(40%); } "
+        }
+      ],
+      "aiSubtitle": {
+        "enable": true,
+        "urlRegex": [
+          "m.youtube.com/watch*",
+          "m.youtube.com/embed*",
+          "m.youtube.com/live*"
+        ]
+      }
+    }
+  },
+  {
+    "id": "youtube-embed",
+    "mainFrameMinTextCount": 0,
+    "mainFrameMinWordCount": 0,
+    "subtitleRule.add": {
+      "type": "youtube",
+      "hookType": "xhr_response",
+      "subtitleUrlRegExp": "(/api/timedtext)",
+      "translateSelectors": [
+        ".caption-window",
+        ".caption-visual-line"
+      ],
+      "videoPlayerSelector": ".html5-video-player.playing-mode,.html5-video-player.paused-mode",
+      "loadingContainerSelector": ".ytp-caption-window-container",
+      "videoADSelector": ".ytp-ad-player-overlay",
+      "subtitleButtonSelector": ".html5-video-player.playing-mode .ytp-subtitles-button,.html5-video-player.paused-mode .ytp-subtitles-button",
+      "languageSelector": ".ytp-menuitem-label",
+      "injectedCss": [
+        "#shorts-player .ytp-caption-window-bottom {top: 2%; bottom: unset!important;} #immersive-translate-quick-button-container,.immersive-translate-quick-button-container {font-size: 12px;z-index:1001;}"
+      ],
+      "quickButtonRule": {
+        "appendSelector": ".ytp-right-controls",
+        "insertBeforeSelector": ".ytp-subtitles-button",
+        "injectedGlobalCSS": ".immersive-translate-quick-button-container {display: inline-block; vertical-align: top; height: 42px;}"
+      },
+      "quickButtonRules": [
+        {
+          "urlPattern": [
+            "www.youtube.com/embed/*"
+          ],
+          "appendSelector": "#player-control-overlay .player-controls-top-right:has(> div > button.player-settings-icon)",
+          "injectCSS": ".imt-quick-subtitle-button { width: 48px; margin: 0; justify-content: center; } .imt-quick-subtitle-ai-subtitle-tip { top: calc(100% - 4px); bottom: auto; transform: none; } div:has(> .imt-quick-subtitle-button) + div:has(> [role=tooltip]) { inset: calc(100% - 4px) 0 auto auto !important; transform: none !important; padding: 0 !important; width: max-content; max-width: calc(100vw - 48px); white-space: normal !important; }"
+        }
+      ],
+      "videoSelector": ".html5-video-player.playing-mode video,.html5-video-player.paused-mode video",
+      "rtlInjectedCss": [
+        "[data-immersive-translate_rtl] #immersive-translate-caption-window {direction: rtl;}"
+      ],
+      "attachRule": {
+        "appendSelector": ".html5-video-player.playing-mode,.html5-video-player.paused-mode",
+        "showSupportTips": false,
+        "injectedCSS": [
+          ".imt-caption-container {z-index:40;}",
+          ".imt-caption-window {margin-bottom: 0; bottom: 2%; user-select:text; -webkit-user-select:text;}",
+          ".imt-caption-window {width: 90%;}"
+        ],
+        "injectedGlobalCSS": [
+          ".caption-window {display: none;} ",
+          "#shorts-player #immersive-translate-caption-window { height: 20%;}",
+          ".html5-video-player:not(.ytp-autohide) #immersive-translate-caption-window {bottom: 60px;}"
+        ]
+      },
+      "allowTempEnableSubtitle": true
+    },
+    "matches": "https://www.youtube.com/embed*"
+  },
+  {
+    "id": "youtube",
+    "additionalExcludeSelectors.add": [
+      "yt-content-metadata-view-model",
+      "yt-description-preview-view-model button",
+      ".yt-page-header-view-model__page-header-title"
+    ],
+    "advanceMergeConfig": [
+      {
+        "condition": "true",
+        "advanceConfig": {
+          "generalRule": {
+            "subtitleRule.add": {
+              "aiSubtitle": {
+                "enable": true,
+                "urlRegex": [
+                  "www.youtube.com/live*",
+                  "www.youtube.com/watch*",
+                  "www.youtube.com/embed*"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "condition": "platform==imtAndroid || platform==imtIOSNew || platform==imtIOS",
+        "advanceConfig": {
+          "generalRule": {
+            "subtitleRule.add": {
+              "quickButtonRules": []
+            }
+          }
+        }
+      }
+    ],
+    "excludeMatches": [
+      "https://www.youtube.com/t/terms_paidservice"
+    ],
+    "globalStyles.remove": {
+      "#video-title,h1.ytd-watch-metadata,.ytd-video-renderer,.yt-lockup-metadata-view-model-wiz__title": true,
+      "yt-formatted-string#video-title,.ShortsLockupViewModelHostOutsideMetadataTitle": true,
+      "ytd-expander.ytd-comment-renderer": true,
+      ".page-header-view-model-wiz__page-header-title--page-header-title-large": true
+    },
+    "injectedCss.add": [
+      "#commentCanvas .cmt {display:flex;flex-direction: column;}",
+      "#commentCanvas .cmt font br {display: none;}",
+      "#video-title,h1.ytd-watch-metadata,.ytd-video-renderer,.yt-lockup-metadata-view-model-wiz__title {-webkit-line-clamp: unset !important;max-height: unset !important;}",
+      "yt-formatted-string#video-title,.ShortsLockupViewModelHostOutsideMetadataTitle {-webkit-line-clamp: unset !important;max-height: unset !important;}",
+      "ytd-expander.ytd-comment-renderer {--ytd-expander-max-lines: 1000;}",
+      ".page-header-view-model-wiz__page-header-title--page-header-title-large {-webkit-line-clamp: unset !important;max-height: unset !important;}",
+      "#title,#video-title,.yt-lockup-metadata-view-model__title,.ytLockupMetadataViewModelTitle,.shortsLockupViewModelHostOutsideMetadataTitle,h1.ytd-watch-metadata,.ytwFeedAdMetadataViewModelHostTextsStyleStandardHeadline {-webkit-line-clamp: unset !important;max-height: unset !important;}"
+    ],
+    "matches": [
+      "www.youtube.com"
+    ],
+    "selectors.add": [
+      ".ytLockupMetadataViewModelTitle,.shortsLockupViewModelHostOutsideMetadataTitle",
+      "yt-formatted-string > span",
+      "#commentCanvas .cmt",
+      ".ytwTranscriptSegmentViewModelHost",
+      "ytd-shorts ytd-structured-description-content-renderer .ytVideoTitleHeaderViewModelTitle",
+      "ytd-shorts ytd-expandable-video-description-body-renderer #plain-snippet-text"
+    ],
+    "subtitleRule.add": {
+      "subtitleUrlRegExp": "(/api/timedtext)",
+      "quickButtonRule": {
+        "appendSelector": ".ytp-right-controls",
+        "insertBeforeSelector": ".ytp-right-controls-left",
+        "injectedGlobalCSS": ".ytp-chrome-controls {position: relative; z-index: 70;}"
+      },
+      "quickButtonRules": [
+        {
+          "appendSelector": ".ytdShortsPlayerControlsRightControls",
+          "insertBeforeSelector": "#closed-captioning-button-container",
+          "urlPattern": [
+            "www.youtube.com/shorts*"
+          ],
+          "injectCSS": ".imt-quick-subtitle-pop-content { top: 44px; bottom: unset; transform: translateX(40%); } "
+        }
+      ],
+      "attachRule": {
+        "appendSelector": ".html5-video-player.playing-mode,.html5-video-player.paused-mode",
+        "showSupportTips": false,
+        "injectedCSS": [
+          ".imt-caption-container {z-index:40;}",
+          ".imt-caption-window {margin-bottom: 0; bottom: 2%; user-select:text; -webkit-user-select:text;}",
+          ".imt-caption-window {width: 90%;}"
+        ],
+        "injectedGlobalCSS": [
+          ".caption-window {display: none;} ",
+          "#shorts-player #immersive-translate-caption-window { height: 20%;}",
+          ".html5-video-player:not(.ytp-autohide) #immersive-translate-caption-window {bottom: 60px;}"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tvYoutube",
+    "matches": [
+      "tv.youtube.com"
+    ],
+    "subtitleRule.add": {
+      "preTranslation": false,
+      "subtitleUrlRegExp": "(/api/timedtext)",
+      "attachRule": {
+        "appendSelector": ".html5-video-player",
+        "injectedCSS": [
+          ".imt-caption-container {z-index:40;}",
+          ".imt-caption-window {margin-bottom: 2%;}",
+          ".imt-caption-window {width: 90%;}"
+        ],
+        "injectedGlobalCSS": [
+          ".caption-window {display: none;} ",
+          "#shorts-player #immersive-translate-caption-window { height: 20%;}",
+          ".html5-video-player:not(.ytp-autohide) #immersive-translate-caption-window {bottom: 60px;}"
+        ]
+      }
+    }
+  },
+  {
+    "id": "youtube-subtitle",
+    "matches": [
+      "music.youtube.com"
+    ],
+    "subtitleRule.add": {
+      "quickButtonRules": [
+        {
+          "urlPattern": [
+            "www.youtube-nocookie.com/embed/*"
+          ],
+          "appendSelector": "#player-control-overlay .player-controls-top-right:has(> div > button.player-settings-icon)",
+          "injectCSS": ".imt-quick-subtitle-button { width: 48px; margin: 0; justify-content: center; } .imt-quick-subtitle-ai-subtitle-tip { top: calc(100% - 4px); bottom: auto; transform: none; } div:has(> .imt-quick-subtitle-button) + div:has(> [role=tooltip]) { inset: calc(100% - 4px) 0 auto auto !important; transform: none !important; padding: 0 !important; width: max-content; max-width: calc(100vw - 48px); white-space: normal !important; }"
+        }
+      ],
+      "attachRule": {
+        "appendSelector": ".html5-video-player",
+        "injectedCSS": [
+          ".imt-caption-container {z-index:40;}",
+          ".imt-caption-window {margin-bottom: 2%;}",
+          ".imt-caption-window {width: 90%;}"
+        ],
+        "injectedGlobalCSS": [
+          ".caption-window {display: none;} ",
+          "#shorts-player #immersive-translate-caption-window { height: 20%;}",
+          ".html5-video-player:not(.ytp-autohide) #immersive-translate-caption-window {bottom: 60px;}"
+        ]
+      }
+    }
+  },
+  {
+    "id": "instagramMessage"
+  },
+  {
+    "id": "instagramPost",
+    "imageRule.remove": {
+      "enableParentTriggerTools": true
+    }
+  },
+  {
+    "id": "otherInstagram",
+    "imageRule.remove": {
+      "enableParentTriggerTools": true
+    },
+    "matches": [
+      "https://www.instagram.com/*"
+    ],
+    "selectors.add": [
+      "a[href*='explore/locations/']"
+    ]
+  },
+  {
+    "id": "googleScholar",
+    "matches": [
+      "scholar.google.*/*"
+    ],
+    "selectors.add": [
+      ".gs_fma_wpr",
+      "#gs_as_hp_main"
+    ]
+  },
+  {
+    "id": "googleMail",
+    "matches": [
+      "mail.google.com"
+    ]
+  },
+  {
+    "id": "googleNews",
+    "matches": [
+      "news.google.com"
+    ]
+  },
+  {
+    "id": "discord",
+    "enableInputDeepActive": false,
+    "globalStyles.remove": {
+      "main div[class^=headerText]": true,
+      "main div[class^=message]": true,
+      "main div[class^=text]": true,
+      "h3[data-text-variant='heading-lg/semibold']": true
+    },
+    "injectedCss.add": [
+      "main div[class^=headerText],main div[class^=message],main div[class^=text] {max-height: unset;}",
+      "h3[data-text-variant='heading-lg/semibold'] {-webkit-line-clamp: unset;line-height: unset;}",
+      "[class*='guildDetails'] > [class*='description'] {-webkit-line-clamp: unset;}"
+    ],
+    "inputConfig.add": {
+      "tutorialsSelectors": [
+        "[class*='placeholder'][aria-hidden='true']"
+      ],
+      "tutorialsText": "输入中文后快速连击 3 次空格键翻译，与外国人轻松对话"
+    },
+    "matches": [
+      "https://discord.com/channels/*"
+    ],
+    "preTranslateLimiter.add": {
+      "side.selectors": [
+        "[class*='sidebarList']"
+      ],
+      "side.enableTranslate": false
+    }
+  },
+  {
+    "id": "telegram",
+    "additionalExcludeSelectors.remove": [
+      ".notranslate",
+      "[translate=no]"
+    ],
+    "excludeSelectors.add": [
+      ".document.ext-rar,.bubble-name-forwarded"
+    ],
+    "excludeSelectors.remove": [
+      ".document-wrapper"
+    ],
+    "inputConfig.add": {
+      "tutorialsSelectors": [
+        "span.input-field-placeholder"
+      ],
+      "tutorialsText": "输入中文后快速连击 3 次空格键翻译，与外国人轻松对话"
+    },
+    "selectors.add": [
+      "[class*='tabs-tab page-password active']",
+      "#auth-qr-form",
+      ".document-message"
+    ]
+  },
+  {
+    "id": "googleIndex",
+    "inputConfig.add": {
+      "tutorialsText": "输入中文后快速连击 3 次空格键翻译，搜索结果不同哦"
+    },
+    "inputTutorialsSelectors.remove": [
+      "textarea#APjFqb"
+    ],
+    "inputTutorialsText.remove": true,
+    "matches": [
+      "https://www.google.com/"
+    ]
+  },
+  {
+    "id": "googleSearch",
+    "excludeSelectors.add": [
+      "[class='SPa6uf Hqu6dd OSrXXb']",
+      "[class='ZtihLe YrbPuc']",
+      "[class='kb0PBd A9Y9g'] .TXwUJf,[class='kb0PBd cvP2Ce'] .TXwUJf",
+      "[class='wep10b vDF3Oc jIrdcd'],[class='gqF9jc YrbPuc']",
+      "span[data-ts]"
+    ],
+    "excludeSelectors.remove": [
+      "a[role=presentation] > div > div:first-child",
+      "[id=bres]"
+    ],
+    "extraBlockSelectors.add": [
+      "[role=heading]"
+    ],
+    "globalStyles.remove": {
+      ".V82bz": true,
+      ".pe7FNb": true,
+      ".promotion-3PDMAb": true,
+      ".uAKcGb": true,
+      "div[data-content-feature='1'] > div": true,
+      "div[style='-webkit-line-clamp:2']": true,
+      "div[style='-webkit-line-clamp:3']": true,
+      "div[style='-webkit-line-clamp:4']": true,
+      ".Pw4Ldf.RsCEN": true,
+      ".related-question-pair": true
+    },
+    "ignoreZhCNandZhTW.remove": true,
+    "injectedCss.add": [
+      ".V82bz,.uAKcGb,.F0FGWb,.Hdw6tb,.M1Sizc,.XVPTd,.Yt787.JGD2rd,.ITZIwc {-webkit-line-clamp: unset!important;max-height: unset!important;}",
+      ".pe7FNb {-webkit-line-clamp: unset!important;}",
+      ".promotion-3PDMAb {display: none!important;}",
+      "div[data-content-feature='1'] > div {-webkit-line-clamp: unset!important;max-height: unset!important;}",
+      "div[style='-webkit-line-clamp:*'] {-webkit-line-clamp: unset!important;max-height: unset!important;}",
+      "div[role='heading'][id^='news_title_tsuid_'][data-imt-p='1'] {-webkit-line-clamp: unset!important;height: auto!important;overflow: visible!important;}",
+      ".Pw4Ldf.RsCEN {height:unset!important;}",
+      ".related-question-pair {overflow:auto!important;}"
+    ],
+    "matches": [
+      "www.google.*/search*"
+    ],
+    "searchEnhancementConfig": []
+  },
+  {
+    "id": "weibo",
+    "excludeMatches.add": [
+      "kefu.weibo.com"
+    ],
+    "selectors.add": [
+      ".wbpro-feed-content",
+      ".wbpro-list .text"
+    ]
+  },
+  {
+    "id": "medium",
+    "excludeSelectors.remove": [
+      ".al.b.bl.ag.bp",
+      ".al.b.bl.ag.ai",
+      ".hx.hy.hz.ia.ib.ab",
+      ".qb.ab",
+      ".ai.bn.n.mj"
+    ],
+    "selectorMatches": [],
+    "selectors.add": [
+      "h1,h2,h3",
+      ".ppapp-form-info,.request-form"
+    ],
+    "selectors.remove": [
+      "h1",
+      "h2",
+      "h3"
+    ]
+  },
+  {
+    "id": "ebay",
+    "globalStyles.remove": {
+      "[itemprop=name]": true,
+      ".merch-item-title": true
+    },
+    "injectedCss.add": [
+      ".iS4T .zgfQ .uHzw .Ep66 {-webkit-line-clamp: unset;max-height: unset;}",
+      "[itemprop=name],.merch-item-title {-webkit-line-clamp: unset;max-height: unset;}"
+    ],
+    "matches": [
+      "www.ebay.com"
+    ]
+  },
+  {
+    "id": "primevideo",
+    "_comment": "自托管字幕；广告前后时间轴仍需实测",
+    "matches": [
+      "www.primevideo.com",
+      "https://*.amazon.com/*video*",
+      "https://*.amazon.*/*video*"
+    ],
+    "subtitleRule.add": {
+      "subtitleUrlRegExp": "^(?:(?:[^:/?#]+:)?//[^/?#]+/|(?!//|[^:/?#]+:))[^?#]*\\.ttml2(?:[?#]|$)",
+      "quickButtonRules": [
+        {
+          "appendSelector": "[class*=\"infobar-container\"] > div > div:nth-child(3)"
+        }
+      ],
+      "quickButtonRule": {
+        "appendSelector": "#dv-web-player .atvwebplayersdk-player-container",
+        "injectedGlobalCSS": "#dv-web-player .atvwebplayersdk-player-container > .immersive-translate-quick-button-container { position: absolute; top: max(12px, env(safe-area-inset-top)); right: max(12px, env(safe-area-inset-right)); z-index: 10; pointer-events: auto; }"
+      },
+      "attachRule": {
+        "appendSelector": "#dv-web-player .atvwebplayersdk-video-surface",
+        "injectedGlobalCSS": "#dv-web-player .atvwebplayersdk-captions-overlay, #dv-web-player .atvwebplayersdk-captions-text { display: none !important; }"
+      }
+    }
+  },
+  {
+    "id": "amazon",
+    "additionalExcludeSelectors.add": [
+      ".a-color-price,.a-price",
+      "[data-testid='price-section']",
+      "[data-component='dui-badge']",
+      "#glow-ingress-block,#nav-link-accountList,#nav-orders,#nav-cart",
+      ".a-profile-content,[data-hook=product-variation-attributes],[data-hook=helpfulVoteWidget],[data-hook=reportAbuseButton],[data-hook=helpful-vote-statement]"
+    ],
+    "additionalExcludeSelectors.remove": [
+      ".a-color-price"
+    ],
+    "globalStyles.remove": {
+      ".a-carousel-viewport": true,
+      "[class*='clamp']": true,
+      "[data-rows]": true,
+      "[data-a-expander-name='review_text_read_more']": true,
+      ".compact.primaryText.primaryTextOnly": true,
+      ".format": true,
+      "[class*='textButton']": true
+    },
+    "injectedCss.add": [
+      ".a-carousel-viewport {height:unset;}",
+      "[class*='clamp'] {max-height: unset!important;-webkit-line-clamp: unset!important;}",
+      "[data-rows] {max-height: unset!important;-webkit-line-clamp: unset!important;}",
+      "[data-a-expander-name='review_text_read_more'] { max-height: unset;}",
+      ".compact.primaryText.primaryTextOnly {max-height: unset;-webkit-line-clamp: unset;}",
+      ".format {-webkit-line-clamp: unset;}",
+      ".dcl-truncate,[class*='textButton'],span[data-a-max-rows] {max-height:unset!important;-webkit-line-clamp: unset!important;}",
+      ".a-reactive-container-transition,.a-cardui-uninitialized {height:unset!important;max-height:unset!important;}"
+    ],
+    "matches": [
+      "www.amazon.*"
+    ],
+    "preTranslateLimiter.add": {
+      "header.enableTranslate": true
+    },
+    "repeatTranslateNum": 10
+  },
+  {
+    "id": "sellercentral-amazon-message",
+    "bodyRule.add": {
+      "bodySelector": "#case-messages"
+    },
+    "matches": [
+      "https://sellercentral.amazon.*/messaging/inbox*"
+    ]
+  },
+  {
+    "id": "baiduPanVideo",
+    "matches": "pan.baidu.com"
+  },
+  {
+    "id": "googlePlay",
+    "excludeSelectors.add": [
+      ".page-nums"
+    ],
+    "matches": [
+      "play.google.com"
+    ]
+  },
+  {
+    "id": "huggingface",
+    "excludeSelectors.remove": [
+      "a.group > div.flex-1"
+    ],
+    "globalStyles.remove": {
+      ".line-clamp-2": true
+    },
+    "injectedCss.add": [
+      ".line-clamp-2,h2 {-webkit-line-clamp:unset;max-height:unset;}"
+    ],
+    "matches": [
+      "huggingface.co"
+    ]
+  },
+  {
+    "id": "chatOpenai",
+    "inputConfig.add": {
+      "tutorialsSelectors": [
+        ".placeholder"
+      ],
+      "tutorialsText": "输入中文后快速连击 3 次空格键翻译，获得不同的 AI 回复"
+    }
+  },
+  {
+    "id": "deepseek",
+    "inputConfig.add": {
+      "tutorialsSelectors": [
+        "textarea#chat-input"
+      ],
+      "tutorialsText": "输入中文后快速连击 3 次空格键翻译，获得不同的 AI 回复"
+    },
+    "additionalExcludeSelectors.remove": [
+      ".notranslate",
+      "[translate=no]"
+    ],
+    "matches": "chat.deepseek.com"
+  },
+  {
+    "id": "tiktok",
+    "additionalExcludeSelectors.add": [
+      "[class*='DivInfoPosition']",
+      "[data-e2e*='-count']",
+      "[data-e2e='nav-foryou']",
+      "[data-e2e*='view-more']",
+      "[data-e2e*='comment-reply']",
+      "[data-e2e*='comment-username']",
+      "[class*='DivCommentSubContentSplitWrapper']",
+      "[class*='DivViewRepliesContainer']"
+    ],
+    "advanceMergeConfig": [
+      {
+        "condition": "versionNumber>13600 && isMobile==false",
+        "advanceConfig": {
+          "generalRule": {
+            "subtitleRule.add": {
+              "multipleVideoContainerSelector": "[data-e2e='feed-video']:has(video)",
+              "attachRule": {
+                "appendSelector": "[class*='DivVideoPlayerContainer']:has(video)",
+                "injectedCSS": [
+                  ".imt-caption-window { pointer-events: none; }",
+                  ".imt-caption-window .imt-captions-text { pointer-events: auto; }",
+                  ".imt-caption-window.imt-caption-window-top { top: 64px; }"
+                ],
+                "injectedGlobalCSS": [
+                  "[data-e2e='feed-video'] #immersive-translate-caption-window { z-index: 1; }",
+                  "[data-e2e='feed-video']:has(#immersive-translate-caption-window) [class*='DivVideoClosedCaption'] { visibility: hidden !important; }"
+                ]
+              },
+              "quickButtonRule": {
+                "appendSelector": "[class*='DivMediaCardOverlayTopActions']:has(> div > [data-e2e='more-menu-icon']), [data-e2e='anchoring-playback-chrome'] [class*='DivControlsGroup']:has(> div > [data-e2e='more-menu-icon'])",
+                "insertBeforeSelector": "[class*='DivMediaCardOverlayTopActions'] > div:has(> [data-e2e='more-menu-icon']), [data-e2e='anchoring-playback-chrome'] [class*='DivControlsGroup'] > div:has(> [data-e2e='more-menu-icon'])",
+                "injectedGlobalCSS": "[class*='DivMediaCardOverlayTopActions'] > .immersive-translate-quick-button-container { position: relative; z-index: 2; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 150ms, visibility 150ms; } [class*='DivVideoPlayerContainer']:hover [class*='DivMediaCardOverlayTopActions']:has(> div > [data-e2e='more-menu-icon']) > .immersive-translate-quick-button-container, [class*='DivMediaCardOverlayTopActions']:has(> div > [data-e2e='more-menu-icon'][aria-expanded='true']) > .immersive-translate-quick-button-container { opacity: 1; visibility: visible; pointer-events: auto; }",
+                "injectCSS": ".imt-quick-subtitle-button, .imt-quick-subtitle-button:hover, .imt-quick-subtitle-button:active { background: transparent; } .imt-quick-subtitle-button { width: 48px; height: 48px; margin: 0; justify-content: center; }"
+              }
+            }
+          }
+        }
+      },
+      {
+        "condition": "versionNumber>13600 && isMobile==true",
+        "advanceConfig": {
+          "generalRule": {
+            "id": "tiktok-video-mobile",
+            "subtitleRule.add": {
+              "attachRule": {
+                "appendSelector": "[data-e2e='video-slide-active'] [class*='DivPlayerIconContainer']",
+                "injectedCSS": [
+                  ".imt-caption-window { left: 8%; width: 80%; bottom: 110px; pointer-events: none; }",
+                  ".imt-caption-window .imt-captions-text { pointer-events: auto; touch-action: none; }",
+                  ".imt-caption-window.imt-caption-window-top { top: 72px; width: min(80%, calc(92% - 48px - max(12px, env(safe-area-inset-right)))); }"
+                ],
+                "injectedGlobalCSS": [
+                  "[data-e2e='video-slide-active'] #immersive-translate-caption-window { z-index: 1; }"
+                ]
+              },
+              "quickButtonRule": {
+                "appendSelector": "div:has(> #tiktok-webapp-mobile-player-container)",
+                "injectedGlobalCSS": "div:has(> #tiktok-webapp-mobile-player-container) > .immersive-translate-quick-button-container { position: absolute; top: 10px; right: max(12px, env(safe-area-inset-right)); z-index: 13; } div:has(> #tiktok-webapp-mobile-player-container):has(> [class*='DivHeaderContainer'] > a[class*='StyledLinkSearch']) > .immersive-translate-quick-button-container { top: 0; right: max(56px, env(safe-area-inset-right)); --imt-tiktok-button-width: clamp(24px, calc(50vw - 128px), 44px); }",
+                "injectCSS": ".imt-quick-subtitle-button, .imt-quick-subtitle-button:hover, .imt-quick-subtitle-button:active { background: transparent; } .imt-quick-subtitle-button { width: var(--imt-tiktok-button-width, 44px); height: 44px; margin: 0; justify-content: center; } .imt-quick-subtitle-button .logo { display: block; width: 20px; height: 20px; } .imt-quick-subtitle-button .logo > svg { display: block; width: 100%; height: 100%; }"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "excludeSelectors.remove": [
+      "[class*=\"DivInfoPosition\"]"
+    ],
+    "matches": [
+      "https://www.tiktok.com/*/video/*",
+      "https://www.tiktok.com/*"
+    ],
+    "mutationExcludeSelectors.add": [
+      "[class*='DivInfoPosition'] *"
+    ],
+    "mutationExcludeSelectors.remove": [
+      "[class*=\"DivInfoPosition\"] *"
+    ],
+    "selectors.remove": [
+      "[data-e2e^=comment-level]",
+      "[data-e2e=browse-video-desc] > span"
+    ]
+  },
+  {
+    "id": "steamcommunity",
+    "advanceMergeConfig": [
+      {
+        "condition": "isSteam==true",
+        "advanceConfig": {
+          "generalRule": {
+            "excludeSelectors.add": [
+              "#modalContentFrameContainer"
+            ]
+          }
+        }
+      }
+    ],
+    "excludeSelectors.add": [
+      ".found_helpful,.vote_header,.date_posted,.early_access_review,.apphub_CardContentAuthorBlock"
+    ],
+    "extraBlockSelectors.add": [
+      ".apphub_sectionTab"
+    ],
+    "globalStyles.remove": {
+      ".forum_topic,.rightbox_list_option": true,
+      ".forum_topic_name": true,
+      ".forum_topic_op": true
+    },
+    "injectedCss.add": [
+      ".forum_topic,.rightbox_list_option,.appHubShortcut {height: unset;}",
+      ".forum_topic_name {white-space:normal;line-height: 1.25rem; padding: 6px 20px 0 0;}",
+      ".forum_topic_op {clear: left; padding: 0 0 6px 2rem;}"
+    ],
+    "matches": [
+      "steamcommunity.com"
+    ]
+  },
+  {
+    "id": "steampoweredApp",
+    "excludeSelectors.add": [
+      ".user_reviews",
+      ".ReviewContentCtn .title",
+      ".author_counts,.control_block,.vote_info"
+    ],
+    "excludeSelectors.remove": [
+      "[class*=game_title_area]"
+    ],
+    "matches": [
+      "store.steampowered.com/app/*"
+    ],
+    "selectors.remove": [
+      ".game_description_snippet",
+      ".game_area_description",
+      "#earlyAccessHeader",
+      "[id^='ReviewContent'] .content",
+      ".ModalOverlayContent"
+    ]
+  },
+  {
+    "id": "perplexity",
+    "additionalExcludeSelectors.add": [
+      "[data-framer-name='Desktop']"
+    ],
+    "matches": [
+      "https://www.perplexity.ai"
+    ],
+    "selectors.remove": [
+      ".prose",
+      ".my-md",
+      ".line-clamp-2",
+      ".line-clamp-1",
+      "[data-testid=thread-title]",
+      "[class='rounded-md duration-150']",
+      "[data-testid*=article-]"
+    ]
+  },
+  {
+    "id": "whatsapp",
+    "inputConfig.add": {
+      "tutorialsSelectors": [
+        "#main .lexical-rich-text-input div[aria-hidden='true'] > div"
+      ],
+      "tutorialsText": "输入中文后快速连击 3 次空格键翻译，与外国人轻松对话"
+    },
+    "matches": [
+      "web.whatsapp.com"
+    ],
+    "selectors.add": [
+      ".copyable-text",
+      ".quoted-mention"
+    ]
+  },
+  {
+    "id": "bing",
+    "globalStyles.add": {
+      ".b_gwaDl,.b_snipwithnsl": "height:unset !important;"
+    },
+    "matches": [
+      "https://*.bing.com/search*"
+    ]
+  },
+  {
+    "id": "yahoo",
+    "additionalExcludeSelectors.add": [
+      "._ys_jiqava",
+      "#Col2-5-Rmp-Proxy",
+      ".readmore",
+      ".ticker-item-wrapper",
+      ".ticker-list",
+      ".footer"
+    ],
+    "excludeSelectors.add": [
+      "[default-translate]"
+    ],
+    "excludeSelectors.remove": [
+      "._ys_jiqava",
+      "#ybar-inner-wrap",
+      "#Col2-5-Rmp-Proxy"
+    ],
+    "globalStyles.remove": {
+      "#atomic .Mt\\(20px\\)": true,
+      "[class*='LineClamp']": true,
+      "a[class*='js-content-viewer']> div[class*='Td\\(n\\)']": true,
+      "[class*='_ys_24482e']": true,
+      "#Aside > :first-child": true
+    },
+    "injectedCss.add": [
+      "[class*='line-clamp'],h3.clamp {-webkit-line-clamp:unset!important;}",
+      "#atomic .Mt\\(20px\\) {margin-top: 100px;}",
+      "[class*='LineClamp'] {-webkit-line-clamp:unset;max-height:unset;}",
+      "a[class*='js-content-viewer']> div[class*='Td\\(n\\)'] {overflow: scroll;}",
+      "[class*='_ys_24482e'] {-webkit-line-clamp:unset;}",
+      "#Aside > :first-child {overflow:scroll;}"
+    ],
+    "likePreSelectors.add": [
+      ".body-wrapper",
+      "body"
+    ],
+    "matches": [
+      "*.yahoo.*"
+    ],
+    "preTranslateLimiter.add": {
+      "header.enableTranslate": true
+    }
+  },
+  {
+    "id": "nytimes",
+    "additionalExcludeSelectors.add": [
+      "[data-testid=user-header]",
+      "[data-testid^='recommend-button']",
+      "[data-testid=copy-link]",
+      ".css-mydst6 > a"
+    ],
+    "matches": [
+      "www.nytimes.com"
+    ]
+  },
+  {
+    "id": "claudeAi",
+    "additionalExcludeSelectors.add": [
+      "[data-cds='Icon']"
+    ],
+    "matches": [
+      "claude.ai"
+    ]
+  },
+  {
+    "id": "cnn",
+    "_comment": "多视频页面不好处理，暂时不支持",
+    "matches": [
+      "*.cnn.com"
+    ]
+  },
+  {
+    "id": "bilibili",
+    "enableInputDeepActive": true,
+    "excludeSelectors.add": [
+      "#pictures,#note,#info,#footer,#expander-footer,.playinfo,.upname,#bilibili-player"
+    ],
+    "matches": [
+      "www.bilibili.com"
+    ],
+    "mouseHoverExcludeSelectors.add": [
+      "#user-name",
+      ".view-more"
+    ],
+    "subtitleRule.add": {
+      "loadingContainerSelector": ".bpx-player-subtitle-wrap",
+      "quickButtonRule": {
+        "appendSelector": "#bilibili-player .bpx-player-control-bottom-right",
+        "injectCSS": ".imt-quick-subtitle-button { height: 60%; } .label { display: none; } .logo,.logo svg { width: 70%; } .imt-quick-subtitle-button { margin: 0 8px;}",
+        "insertBeforeSelector": "#bilibili-player .bpx-player-ctrl-quality",
+        "ccEnableSelector": "#bilibili-player .bpx-player-ctrl-subtitle"
+      }
+    }
+  },
+  {
+    "id": "bilibili-mobile",
+    "subtitleRule.add": {
+      "type": "general",
+      "videoSelector": ".m-video-player .gsl-area video",
+      "subtitleUrlRegExp": "aisubtitle.hdslb.com/bfs",
+      "generalSetting": {
+        "itemsPath": "body",
+        "textKey": "content",
+        "startKey": "from",
+        "endKey": "to"
+      },
+      "attachRule": {
+        "appendSelector": ".m-video-player .gsl-area",
+        "injectedCSS": [
+          ":host { z-index: 1; }"
+        ]
+      },
+      "quickButtonRule": {
+        "appendSelector": ".m-video-player .gsl-control-right",
+        "insertBeforeSelector": ".m-video-player .gsl-control-right > .gsl-btn-vol",
+        "injectCSS": ".imt-quick-subtitle-button { width: 44px; height: 44px; margin: 0; justify-content: center; } .imt-quick-subtitle-button .logo svg { width: 20px; height: 20px; }"
+      }
+    },
+    "matches": "m.bilibili.com/video/*"
+  },
+  {
+    "id": "netflix",
+    "additionalExcludeSelectors.add": [
+      ".source-cue"
+    ],
+    "subtitleRule.add": {
+      "hookType": "fetch|xhr",
+      "attachRule": {
+        "appendSelector": ".watch-video--player-view > div",
+        "injectedGlobalCSS": ".player-timedtext {display:none!important;}",
+        "injectedCSS": [
+          ".imt-caption-window {margin-bottom: 0; bottom: 10%;}",
+          ".imt-caption-window {width: 90%;}"
+        ],
+        "isDelay": true
+      }
+    }
+  },
+  {
+    "id": "apple",
+    "excludeSelectors.add": [
+      "[default-translate]",
+      ".vue-recycle-scroller"
+    ],
+    "matches": [
+      "developer.apple.com"
+    ]
+  },
+  {
+    "id": "datalab.naver",
+    "injectedCss.add": [
+      ".tab_list_area .list_itm {height: unset !important;}",
+      ".section.main_tab_opt .select {height: unset !important;}"
+    ],
+    "matches": "datalab.naver.com"
+  },
+  {
+    "id": "hbomax",
+    "_comment": "自托管会导致时间轴对应不上",
+    "matches": [
+      "play.max.com"
+    ],
+    "subtitleRule.add": {
+      "subtitleUrlRegExp": "\\.vtt"
+    },
+    "subtitleRule.remove": {
+      "loadingContainerSelector": true
+    }
+  },
+  {
+    "id": "linkedin-learning",
+    "excludeSelectors.add": [
+      ".vjs-text-track-display"
+    ],
+    "mutationExcludeSelectors.add": [
+      ".vjs-text-track-display *"
+    ],
+    "injectedCss.add": [
+      ".linked-area *,.e2049567 {max-height: unset !important;-webkit-line-clamp:unset;}"
+    ],
+    "mutationConfig.add": {},
+    "subtitleRule.add": {
+      "type": "multi_attach_vtt",
+      "isInject": true,
+      "hookType": "",
+      "multiSetting": {},
+      "translationOnlyPattern": [
+        "www.linkedin.com/learning/*"
+      ],
+      "subtitleUrlRegExp": "^https://(?:dms\\.licdn\\.com|www\\.linkedin\\.com)/[^?#]*(?:video-captions-webvtt|ambry/\\?x-li-ambry-ep=)",
+      "videoSelector": ":is(.classroom-layout__media, .top-card__video) .video-js video",
+      "quickButtonRule": {
+        "appendSelector": ":is(.classroom-layout__media, .top-card__video) .video-js .vjs-control-bar",
+        "insertBeforeSelector": ".vjs-captions-menu-toggle, .vjs-captions-toggle"
+      },
+      "attachRule": {
+        "appendSelector": ":is(.classroom-layout__media, .top-card__video) .video-js",
+        "injectedGlobalCSS": [
+          ":is(.classroom-layout__media, .top-card__video) .video-js:has(> #immersive-translate-caption-window[data-imt-caption-ready]) .vjs-text-track-display { display: none !important; }"
+        ],
+        "injectedCSS": [
+          ".imt-caption-container { z-index: 1; }",
+          ".imt-caption-window { width: 90%; }",
+          ".imt-captions-text:not(:has(.source-cue)) .loading-text { display: none; }"
+        ]
+      }
+    },
+    "matches": "www.linkedin.com/learning/*"
+  },
+  {
+    "id": "linkin",
+    "injectedCss.add": [
+      ".linked-area *,.e2049567 {max-height: unset !important;-webkit-line-clamp:unset;}"
+    ],
+    "injectedCss.remove": [
+      ".linked-area * {max-height: unset !important;}"
+    ],
+    "matches": [
+      "*.linkedin.com"
+    ],
+    "subtitleRule.add": {
+      "subtitleUrlRegExp": "/.*ambry/\\?x-li-ambry-ep=.*|.*video-captions-webvtt.*/|^https://dms\\.licdn\\.com/playlist/vid/v2/(?:[^/?#]+/)*video-auto-caption-webvtt-acs-singleton/",
+      "multipleVideoContainerSelector": ".classroom-layout__media, div[data-color-scheme=\"dark\"]:has(> div > .video-js)",
+      "quickButtonRules": [
+        {
+          "appendSelector": "div:has(> button[data-testid=\"subtitle-toggle-btn\"])",
+          "insertBeforeSelector": "button[data-testid=\"subtitle-toggle-btn\"]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "imdb",
+    "matches": [
+      "www.imdb.com",
+      "m.imdb.com"
+    ],
+    "subtitleRule.add": {
+      "attachRule": {
+        "appendSelector": "#imdbnext-vp-jw-single",
+        "injectedGlobalCSS": [
+          ".jw-text-track-display { display: none !important; }"
+        ],
+        "injectedCSS": [
+          ".imt-caption-window {width: 90%;}"
+        ]
+      }
+    }
+  },
+  {
+    "id": "vk.com",
+    "matches": [
+      "vk.com/video*"
+    ]
+  },
+  {
+    "id": "foxnews-video",
+    "mainFrameMinTextCount": 0,
+    "mainFrameMinWordCount": 0,
+    "excludeSelectors.add": [
+      "#player"
+    ],
+    "mutationExcludeSelectors.add": [
+      "#player *"
+    ],
+    "subtitleRule.add": {
+      "type": "subsrt",
+      "subtitleUrlRegExp": "media/v1/text/vtt/.*/text\\.vtt(?:$|[?#])",
+      "hookType": "fetch|xhr",
+      "loadingContainerSelector": ".amp-captioning",
+      "enableHookDownload": true,
+      "quickButtonRule": {
+        "appendSelector": ".amp-controls",
+        "insertBeforeSelector": ".amp-settings",
+        "ccEnableSelector": ".amp-cc",
+        "injectCSS": ".label { display: none; } .logo,.logo svg { width: 18px !important; height: 18px !important; } .imt-quick-subtitle-button { margin: 0 6px; }"
+      }
+    },
+    "matches": [
+      "https://static.foxnews.com/static/orion/html/video/iframe/vod.html*"
+    ]
+  },
+  {
+    "id": "dailymotion",
+    "subtitleRule.add": {
+      "hookType": "xhr|fetch",
+      "type": "webvtt",
+      "subtitleUrlRegExp": "/video/.*\\.vtt",
+      "quickButtonRule": {
+        "appendSelector": ".controls_bottom_right",
+        "insertBeforeSelector": ".subtitles_toggle_button",
+        "ccEnableSelector": "button.subtitles_toggle_button"
+      }
+    },
+    "subtitleRule.remove": {
+      "subsrtFormat": true
+    }
+  },
+  {
+    "id": "bbc-iplayer",
+    "subtitleRule.add": {
+      "videoSelector": "smp-toucan-player->smp-playback->video#smpVideoElement",
+      "multipleVideoContainerSelector": ".player:has(> .player__container)",
+      "attachRule": {
+        "appendSelector": "smp-toucan-player->smp-video-layout->.video_layout_outer_container",
+        "injectedGlobalCSSContainer": "smp-toucan-player->smp-video-layout->.video_layout_outer_container",
+        "injectedGlobalCSS": "smp-subtitles { display: none !important; }"
+      },
+      "enableHookDownload": true,
+      "quickButtonRule": {
+        "appendSelector": ".player__container",
+        "injectedGlobalCSS": ".player__container > .immersive-translate-quick-button-container { position: absolute; top: 16px; right: 16px; z-index: 2147483646; }",
+        "injectCSS": ".imt-quick-subtitle-pop-content { top: 40px; bottom: auto; }"
+      }
+    },
+    "subtitleRule.remove": {
+      "appendSelector": true
+    }
+  },
+  {
+    "id": "bbc-emp",
+    "matches": [
+      "https://emp.bbc.*/emp/*"
+    ],
+    "subtitleRule.add": {
+      "attachRule": {
+        "appendSelector": ".p_subtitlesContainer",
+        "injectedGlobalCSS": [
+          ".p_subtitlesContainer .p_paragraph {display: none !important;}"
+        ],
+        "injectedCSS": [
+          ".imt-caption-window {width: 90%;}"
+        ]
+      },
+      "xmlSetting": {
+        "subtitleItemSelector": "p",
+        "startAttr": "begin",
+        "endAttr": "end",
+        "timeDivisor": 1000,
+        "timePartCount": 3
+      }
+    }
+  },
+  {
+    "id": "disneyplus",
+    "subtitleRule.add": {
+      "enableHookDownload": false
+    }
+  },
+  {
+    "id": "bardGoogle",
+    "matches": [
+      "bard.google.com"
+    ]
+  },
+  {
+    "id": "chatGoogle",
+    "matches": [
+      "chat.google.com"
+    ]
+  },
+  {
+    "id": "gemini.google",
+    "matches": [
+      "gemini.google.com"
+    ]
+  },
+  {
+    "id": "otherGoogle",
+    "additionalExcludeSelectors.add": [
+      ".GmuOkf,.d8aLif,.JYW4cc"
+    ],
+    "extraInlineSelectors.add": [
+      "span > button"
+    ],
+    "forceFormatPre": true,
+    "isTransformPreTagNewLine": true,
+    "matches": [
+      "*.google.com"
+    ]
+  },
+  {
+    "id": "bsky.app",
+    "additionalExcludeSelectors.add": [
+      "[data-testid^=homeScreenFeedTabs]",
+      "[data-testid^=repostCount]",
+      "[data-testid^=likeCount]",
+      "[data-testid^=quoteCount]",
+      "[data-testid^=replyBtn]",
+      "[aria-label='View profile']"
+    ],
+    "additionalInlineSelectors.add": [
+      "a[role=link][href^='/hashtag/']"
+    ],
+    "excludeSelectors.remove": [
+      "[class='css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a']",
+      "[class='css-175oi2r r-1la3zjv r-3o4zer']",
+      "[data-testid^=homeScreenFeedTabs]",
+      "[class='css-146c3p1 r-1loqt21']",
+      "[class='css-1jxf684 r-1loqt21']",
+      "[data-testid=repostCount]",
+      "[data-testid=likeCount]",
+      "[data-testid=replyBtn]",
+      "[style='flex: 1 1 0%; flex-direction: row; align-items: center; padding-bottom: 4px; gap: 4px; z-index: 20;']"
+    ],
+    "ignoreRichSelectors.add": [
+      "[data-testid*=postThread] a[role=link][href^='/hashtag/']",
+      "[data-testid*=feedItem] a[role=link][href^='/hashtag/']"
+    ],
+    "matches": [
+      "https://bsky.app"
+    ]
+  },
+  {
+    "id": "seller-tiktok",
+    "injectedCss.add": [
+      "[data-tid=m4b_overflow_text_multiply] {height:unset!important;-webkit-line-clamp:unset!important;}",
+      "[class^=replyText],[class^=productItemInfo],[class^=reviewText] {height:unset!important;-webkit-line-clamp:unset!important;}"
+    ],
+    "matches": [
+      "seller.tiktok.com",
+      "seller-my.tiktok.com",
+      "affiliate.tiktok*.com"
+    ]
+  },
+  {
+    "id": "ru-sites",
+    "injectedCss.add": [
+      ".product-page,.comment-card,.comment-card__message {block-size:unset!important;}",
+      "[class^=supplierName],[class^=supplierName] * {white-space:unset;}",
+      "[class*=categoryLinkNav] {width:min-content;}",
+      ".bq03_5_3-a6,.bq03_5_3-a5,.a2p5_6_9-a0 {-webkit-line-clamp:unset!important;height:unset!important;}"
+    ],
+    "excludeSelectors.add": [
+      ".product-card__tip--sale",
+      "[data-widget='webStickyProducts']",
+      ".price,[class^=priceWrap]",
+      ".j-big-media-placements-block",
+      "[class^='priceBlock'],[class^='product-card__rating'],[class^=productLinePrice],[class^=sizesList]",
+      ".c35_3_16-a0,.pdp_jb1,.b5_6_3-a3,.tsHeadline600Large,.tsHeadline500Medium"
+    ],
+    "preTranslateLimiter.add": {
+      "side.selectors": [],
+      "header.selectors": []
+    },
+    "matches": [
+      "www.wildberries.ru",
+      "www.ozon.ru"
+    ]
+  },
+  {
+    "id": "autoHeight",
+    "excludeMatches": [
+      "https://followin.io/*"
+    ],
+    "excludeSelectors.add": [
+      "[class*='paper-author'],[class*='paper-info']"
+    ],
+    "injectedCss.add": [
+      "div.jdd-product-info-box {height:unset!important;}",
+      "span.hotData-text { -webkit-line-clamp: unset !important; line-clamp: unset !important;}",
+      "div.line-clamp-4 { -webkit-line-clamp: unset; max-height: unset;}",
+      "[class*='titleTypography'] {-webkit-line-clamp: unset !important;}",
+      ".div-text-line-three { -webkit-line-clamp: unset; max-height: unset;}",
+      ".data-title { -webkit-line-clamp: unset!important; max-height: unset!important;}",
+      ".paper-title,.search-result-abstract.folded,.list-group-item-mod h5 { -webkit-line-clamp: unset!important; max-height: unset!important;}",
+      ".kb-advanced-heading-link,.limited-text { -webkit-line-clamp: unset!important; max-height: unset!important;}",
+      ".entry-card-title,.entry-card-snippet { -webkit-line-clamp: unset!important; max-height: unset!important;}",
+      "span.line-clamp-2 { -webkit-line-clamp: unset!important; max-height: unset!important;}",
+      ".css-1yo0yr8 {-webkit-line-clamp: unset!important; max-height: unset!important;}",
+      "[class*='line-clamp-'],[class*='line-clamp-'] font {white-space:unset!important;-webkit-line-clamp: unset!important; max-height: unset!important;}",
+      ".product-card__brand-wrap {white-space:unset;}",
+      ".card-recommend-oneImg article h4 {max-height:unset;-webkit-line-clamp:unset;}",
+      ".description__4cb8a {max-height:unset;-webkit-line-clamp:unset;}",
+      ".link-container {height:unset!important;-webkit-line-clamp:unset!important;}",
+      ".plugin-desc {max-height:unset;-webkit-line-clamp:unset;}",
+      "[style*='max-height'] {max-height:unset!important;}",
+      "[data-hero-proof] .hero-proof-stage,[data-hero-proof] .hero-proof-panel:not([hidden]){height:auto!important;display:grid!important;}[data-hero-proof] .hero-proof-panel,[data-hero-proof] .hero-proof-layer,[data-hero-proof] .hero-proof-canvas{position:relative!important;grid-area:1/1!important;}[data-hero-proof] .hero-proof-canvas>article{height:auto!important;min-height:var(--proof-card-h);}[data-hero-proof] .proof-polish footer{flex-wrap:wrap!important;}",
+      ".why-pm-lines > li > .immersive-translate-target-wrapper {grid-column:2;}"
+    ],
+    "matches": [
+      "www.wildberries.ru",
+      "discord.com/discovery*",
+      "duckduckgo.com"
+    ],
+    "selectorMatches": []
+  },
+  {
+    "id": "preSites",
+    "matches": [
+      "*.mercadolibre.com"
+    ],
+    "selectorMatches": []
+  },
+  {
+    "id": "deepFrameTranslate",
+    "matches": [
+      "academy.notion.com"
+    ]
+  },
+  {
+    "id": "NoTranslate",
+    "excludeMatches": [
+      "eproofing.springer.com/*/journals/*"
+    ],
+    "isTransformPreTagNewLine": true,
+    "matches": [
+      "*.tiktok.com",
+      "www.perplexity.ai",
+      "mail.qq.com",
+      "paragon-eu.amazon.com",
+      "academy.openai.com"
+    ],
+    "selectorMatches": []
+  }
+]
