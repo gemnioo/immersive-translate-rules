@@ -367,4 +367,6 @@ Never put API keys in these files. The feed doesn't need any.
 
 ## Credits and license
 
-The extension and the rule data come from [Immersive Translate](https://github.com/immersive-translate/immersive-translate), which publishes no license for them. This project isn't connected to or supported by its makers.
+The scripts (`imt_rules.py`, `patch_feed_url.py`) and the documentation in this repository are under the [MIT License](LICENSE).
+
+The MIT License does **not** cover the rule data in the JSON files. That data and the extension come from [Immersive Translate](https://github.com/immersive-translate/immersive-translate), which publishes no license for them. This project isn't connected to or supported by its makers.
