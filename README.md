@@ -6,7 +6,7 @@ This is an unofficial, personal project. It works with unpacked Chrome and with 
 
 **Official 1.18.1 download:** [Immersive Translate v1.18.1 release page](https://github.com/immersive-translate/immersive-translate/releases/tag/v1.18.1) ([check your copy](#check-your-1181-download))
 
-**Just want to install it?** Go to [Setup for Chrome](#setup-for-chrome-macos) or [Setup for Firefox](#setup-for-firefox-macos).
+**Just want to install it?** Go to [Chrome on macOS](#setup-for-chrome-macos), [Chrome on Windows 10/11](#setup-for-chrome-windows-1011) or [Firefox on macOS](#setup-for-firefox-macos).
 
 - [1. Why this project exists](#1-why-this-project-exists)
 - [2. What changed between 1.18.1 and 1.36.5](#2-what-changed-between-1181-and-1365)
@@ -203,13 +203,15 @@ Both contain the same 79 updated rules (Chrome).
 
 ## 5. How to use it
 
-You need Python 3.8 or newer. On macOS, `python3 --version` in Terminal shows what you have. No other packages are needed.
+You need Python 3.8 or newer. No other packages are needed.
 
-First, download this repository:
+**On macOS**, `python3 --version` in Terminal shows what you have. Then download this repository:
 
 ```bash
 git clone https://github.com/gemnioo/immersive-translate-rules.git ~/Downloads/immersive-translate-rules
 ```
+
+**On Windows**, go straight to [Setup for Chrome (Windows 10/11)](#setup-for-chrome-windows-1011).
 
 ### Setup for Chrome (macOS)
 
@@ -253,6 +255,48 @@ https://x.com/home?imt_refresh_rule=1
 **5. Clear old pasted rules.** If you pasted rules from this project into **Edit User Rules** before, remove them. The feed replaces them.
 
 **To check that it worked**, open `chrome-extension://bpoadfkcbjbfhfodiogcnhhhpibjhbnh/options.html#developer`, expand the local storage object and search for `buildinConfigUpdatedAt`. It should show the same date as the end of [`default_config.json`](default_config.json).
+
+### Setup for Chrome (Windows 10/11)
+
+> The note about the Chrome Web Store version above applies here too: save your settings and API keys before you remove it.
+
+Run the commands in **PowerShell** (press Start and type `powershell`). These steps haven't been tested on a real Windows PC yet. If something doesn't work, please open an issue.
+
+**1. Check Python.**
+
+```powershell
+py --version
+```
+
+If Windows can't find `py`, install Python from [python.org](https://www.python.org/downloads/windows/) and open a new PowerShell window. If you installed Python another way, try `python` instead of `py` in all commands.
+
+**2. Download 1.18.1 and unzip it** to your user folder. Chrome loads the extension from this folder every time it starts, so don't move or delete it later.
+
+```powershell
+curl.exe -L -o "$HOME\Downloads\chrome-immersive-translate-1.18.1.zip" https://github.com/immersive-translate/immersive-translate/releases/download/v1.18.1/chrome-immersive-translate-1.18.1.zip
+```
+
+```powershell
+Expand-Archive "$HOME\Downloads\chrome-immersive-translate-1.18.1.zip" -DestinationPath "$HOME\chrome-immersive-translate-1.18.1"
+```
+
+**3. Download the patch script:**
+
+```powershell
+curl.exe -L -o "$HOME\Downloads\patch_feed_url.py" https://raw.githubusercontent.com/gemnioo/immersive-translate-rules/main/patch_feed_url.py
+```
+
+**4. Point the extension to this feed:**
+
+```powershell
+py "$HOME\Downloads\patch_feed_url.py" --ext-dir "$HOME\chrome-immersive-translate-1.18.1" --url https://raw.githubusercontent.com/gemnioo/immersive-translate-rules/main/default_config.json
+```
+
+You should see the same 7 `patched …` lines as on macOS.
+
+**5. Load it in Chrome.** Open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the folder `chrome-immersive-translate-1.18.1` in your user folder (`C:\Users\<your name>`).
+
+**6. Finish** with steps 4 and 5 of [Setup for Chrome (macOS)](#setup-for-chrome-macos): get the rules now, and clear old pasted rules. They are the same on Windows, and so is the check at the end.
 
 ### Setup for Firefox (macOS)
 
@@ -321,8 +365,16 @@ After the files are committed and pushed to `main`, patched extensions pick them
 
 **Chrome:** restore the original files, then press the reload arrow at `chrome://extensions`.
 
+On macOS:
+
 ```bash
 python3 ~/Downloads/immersive-translate-rules/patch_feed_url.py --ext-dir ~/Desktop/chrome-immersive-translate-1.18.1 --undo
+```
+
+On Windows:
+
+```powershell
+py "$HOME\Downloads\patch_feed_url.py" --ext-dir "$HOME\chrome-immersive-translate-1.18.1" --undo
 ```
 
 Then click the extension's **service worker** link on the same page and run this in its Console to delete the downloaded rules:
@@ -337,10 +389,18 @@ chrome.storage.local.remove("buildinConfig")
 
 This repository doesn't include the 1.18.1 zip files, because Immersive Translate publishes no license that allows sharing them. Keep your own copy in case the official release is ever removed.
 
-If you got a zip from somewhere else, check that it is the same as the official one:
+If you got a zip from somewhere else, check that it is the same as the official one.
+
+On macOS:
 
 ```bash
 shasum -a 256 ~/Downloads/chrome-immersive-translate-1.18.1.zip ~/Downloads/firefox-immersive-translate-1.18.1.zip
+```
+
+On Windows (it shows the same number in capital letters):
+
+```powershell
+Get-FileHash "$HOME\Downloads\chrome-immersive-translate-1.18.1.zip"
 ```
 
 | File | SHA-256 |
