@@ -4,6 +4,8 @@ Keep the old Immersive Translate **1.18.1** browser extension, but give it the u
 
 This is an unofficial, personal project. It works with unpacked Chrome and with Firefox, and has been tried on macOS in both.
 
+**Official 1.18.1 download:** [Immersive Translate v1.18.1 release page](https://github.com/immersive-translate/immersive-translate/releases/tag/v1.18.1) ([check your copy](#check-your-1181-download))
+
 **Just want to install it?** Go to [Setup for Chrome](#setup-for-chrome-macos) or [Setup for Firefox](#setup-for-firefox-macos).
 
 - [1. Why this project exists](#1-why-this-project-exists)
@@ -320,6 +322,23 @@ chrome.storage.local.remove("buildinConfig")
 ```
 
 **Firefox:** run `browser.storage.local.remove("buildinConfig")` in the Console from way B. If you used way A, also install the original add-on again.
+
+### Check your 1.18.1 download
+
+This repository doesn't include the 1.18.1 zip files, because Immersive Translate publishes no license that allows sharing them. Keep your own copy in case the official release is ever removed.
+
+If you got a zip from somewhere else, check that it is the same as the official one:
+
+```bash
+shasum -a 256 ~/Downloads/chrome-immersive-translate-1.18.1.zip ~/Downloads/firefox-immersive-translate-1.18.1.zip
+```
+
+| File | SHA-256 |
+| :--- | :--- |
+| `chrome-immersive-translate-1.18.1.zip` | `175bec91343aee883372687a2b26b0871e11d06b0d4fae451ccba64089faae67` |
+| `firefox-immersive-translate-1.18.1.zip` | `0bba96cb70a1a61319f7d197b50f20fbf9d8e1a210212f7d9e3476825414366e` |
+
+If the numbers differ, don't install the file.
 
 ---
 
