@@ -400,3 +400,39 @@ Commit and push the file. 1.18.1 takes it within about an hour, or at once if yo
 ```js
 chrome.storage.local.remove("buildinConfig")
 ```
+
+---
+
+## 11. Firefox
+
+Firefox 1.18.1 is built from the same engine but has its own built-in config (481 rules, Chrome has 698), so it has its own feed, `default_config.firefox.json`: 88 updated rules in front. 9 more than Chrome, because those were already in Chrome's 1.18.1. All 88 equal the 1.36.5 target in the real engine, run in Firefox 162.
+
+First turn off automatic updates for Immersive Translate in `about:addons`, or Firefox replaces 1.18.1 with the current version.
+
+### Route 1: regular Firefox, add-on unchanged
+Regular Firefox refuses modified add-ons, even with `xpinstall.signatures.required` set to `false`. But 1.18.1 reads its rules from its own storage, so the feed can be put there directly:
+
+1. Open `about:debugging#/runtime/this-firefox`, find Immersive Translate, click **Inspect**, open **Console**.
+2. Paste this and press Enter (Firefox may ask you to type `allow pasting` first):
+   ```js
+   fetch("https://raw.githubusercontent.com/gemnioo/immersive-translate-rules/main/default_config.firefox.json").then(r => r.json()).then(c => browser.storage.local.set({buildinConfig: c})).then(() => console.log("rules updated"))
+   ```
+3. When it prints `rules updated`, reload your open pages.
+
+The rules stay after a restart. Repeat this after each feed update. The official sync doesn't overwrite them as long as the official file's `minVersion` is above 1.18.1.
+
+### Route 2: Developer Edition, Nightly or ESR, updates itself
+1. In `about:config`, set `xpinstall.signatures.required` to `false`. This turns off signature checks for every add-on in that Firefox.
+2. Unzip `firefox-immersive-translate-1.18.1.zip` and pack a patched copy:
+   ```bash
+   python3 patch_feed_url.py --ext-dir ~/Downloads/firefox-immersive-translate-1.18.1 --url https://raw.githubusercontent.com/gemnioo/immersive-translate-rules/main/default_config.firefox.json --xpi ~/Downloads/immersive-translate-1.18.1-feed.xpi
+   ```
+3. `about:addons` > gear > **Install Add-on From File**. Install it over the existing one; don't remove that first, or its settings and API keys are deleted.
+
+### Update the Firefox feed
+```bash
+python3 imt_rules.py --ext-dir ~/Downloads/firefox-immersive-translate-1.18.1 --feed default_config.firefox.json
+```
+
+### Go back
+In the same Console: `browser.storage.local.remove("buildinConfig")`. For route 2, also install the original add-on again.
