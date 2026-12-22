@@ -26,7 +26,7 @@ The config for a page is put together in layers:
 3. **Your own config.** Entries under **Edit User Rules** go in front of the list. An entry with the same `id` as an existing rule is merged with it first.
 4. **The page.** 1.18.1 takes the first rule whose `matches` fits the address and whose `excludeMatches` doesn't. Then it walks through the page using that rule.
 
-The settings that matter most for text:
+The settings that matter most for text are below. The [official documentation](https://immersivetranslate.com/en/docs/advanced/#rules--matching) describes more of them, but for the current version, so some may do nothing in 1.18.1.
 
 | Setting | What it does |
 | :--- | :--- |
@@ -237,7 +237,7 @@ Websites keep changing, so a rule can get old again.
 
    To stop something from being translated, use `additionalExcludeSelectors.add`.
 
-Use a rule's exact `id` from the feed. Only do this together with the feed. Without it, the merge bug applies.
+The [official documentation](https://immersivetranslate.com/en/docs/advanced/#rules--matching) explains the settings and how to write `matches`. Use a rule's exact `id` from the feed. Only do this together with the feed. Without it, the merge bug applies.
 
 All "never translate" selectors are checked together in one call, so **one invalid selector turns all of them off**. Class names with special characters are a common cause: write `[class~='hover:underline']`, not `.hover:underline`.
 

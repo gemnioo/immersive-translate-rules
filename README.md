@@ -159,6 +159,14 @@ You can see the result in the page's Console (messages start with `Immersive Tra
 - Rules you add under **Edit User Rules** go in front of everything else.
 - If your rule has the **same `id`** as a built-in rule, 1.18.1 merges the two: general rule + built-in rule + your changes.
 
+The official documentation describes the same order:
+
+> Priority (from high to low): Matched rules > generalRule > built-in default config. When a rule is matched, generalRule and the matched rule will be merged, with the rule fields taking priority.
+>
+> — [Immersive Translate docs: Rules & Matching](https://immersivetranslate.com/en/docs/advanced/#rules--matching)
+
+That page also explains the JSON settings, such as `matches`, `selectors`, `excludeSelectors`, `.add` and `.remove`. It is the best place to start if you want to write your own rule. It describes the current version, so [some settings may not work in 1.18.1](#some-rule-settings-dont-work-in-1181), and it doesn't cover the 1.18.1 bug below.
+
 ### Why the feed is better than Edit User Rules
 
 That merge has a bug in 1.18.1. A built-in rule may set the same thing in several steps. The X rule sets its subtitles in three:
@@ -278,6 +286,8 @@ Regular Firefox only installs add-ons signed by Mozilla. Changing the download a
 
 #### B. Snippet (regular Firefox, with 1.18.1 already installed)
 
+This only works if you already have the Mozilla-signed 1.18.1 add-on. The zip from the GitHub release isn't signed, so regular Firefox won't install it. If you don't have 1.18.1 yet, use way A.
+
 1. Open `about:debugging#/runtime/this-firefox`, find Immersive Translate, click **Inspect** and open **Console**.
 2. Paste this and press Enter. Firefox may ask you to type `allow pasting` first.
 
@@ -303,7 +313,7 @@ python3 imt_rules.py --ext-dir ~/Desktop/chrome-immersive-translate-1.18.1 --fee
 python3 imt_rules.py --ext-dir ~/Downloads/firefox-immersive-translate-1.18.1 --feed default_config.firefox.json
 ```
 
-After the files are committed and pushed to `main`, patched extensions pick them up within about an hour. Add `--add example.com` to include another website, or `--list` to see what would change without writing anything.
+After the files are committed and pushed to `main`, patched extensions pick them up within about an hour. Add `--list` to see what would change without writing anything. Add `--add example.com` to include another website. You need to repeat `--add` every time, so to keep a website for good, add it to `TOP_SITES` in `imt_rules.py`.
 
 **Want full control?** Fork this repository and use your fork's address in the `--url` option. A feed replaces the extension's whole built-in config, including its translation service settings, so only use a feed from someone you trust.
 
@@ -357,4 +367,6 @@ Never put API keys in these files. The feed doesn't need any.
 
 ## Credits and license
 
-The extension and the rule data come from [Immersive Translate](https://github.com/immersive-translate/immersive-translate), which publishes no license for them. This project isn't connected to or supported by its makers.
+The scripts (`imt_rules.py`, `patch_feed_url.py`) and the documentation in this repository are under the [MIT License](LICENSE).
+
+The MIT License does **not** cover the rule data in the JSON files. That data and the extension come from [Immersive Translate](https://github.com/immersive-translate/immersive-translate), which publishes no license for them. This project isn't connected to or supported by its makers.
