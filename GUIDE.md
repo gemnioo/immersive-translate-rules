@@ -278,7 +278,8 @@ Chrome lists every error the extension logs, including ones it handles itself. T
 - For Chrome, 3,733 test addresses were run through the real 1.18.1 engine. Each got the same rule from the feed as from the pasted file.
 - The "Show more" fix was replayed with the real engine on a recorded X post. It gave one full translation in 21 of 21 runs.
 - The Chrome setup was run from start to finish: patch, load, download and save the feed from GitHub.
-- Installed on macOS in Chrome and in Firefox (`.xpi`).
+- Installed by hand with the latest stable Chrome and Firefox (December 2026) on macOS and on Windows 10/11. Firefox used the Mozilla-signed 1.18.1 `.xpi` with `default_config.firefox.json`.
+- **Not tested:** the patched `.xpi` for Firefox Developer Edition, Nightly and ESR.
 
 **Known limits:**
 
