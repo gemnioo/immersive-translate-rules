@@ -2,11 +2,11 @@
 
 Keep the old Immersive Translate **1.18.1** browser extension, but give it the up-to-date website rules from the newest version (**1.36.5**).
 
-This is an unofficial, personal project. It works with unpacked Chrome and with Firefox, and has been tried on macOS in both.
+This is an unofficial, personal project. It works with unpacked Chrome and with Firefox, and has been tried in both on macOS and Windows 10/11.
 
 **Official 1.18.1 download:** [Immersive Translate v1.18.1 release page](https://github.com/immersive-translate/immersive-translate/releases/tag/v1.18.1) ([check your copy](#check-your-1181-download))
 
-**Just want to install it?** Go to [Chrome on macOS](#setup-for-chrome-macos), [Chrome on Windows 10/11](#setup-for-chrome-windows-1011) or [Firefox on macOS](#setup-for-firefox-macos).
+**Just want to install it?** Go to [Chrome on macOS](#setup-for-chrome-macos), [Chrome on Windows 10/11](#setup-for-chrome-windows-1011), [Firefox on macOS](#setup-for-firefox-macos) or [Firefox on Windows 10/11](#setup-for-firefox-windows-1011).
 
 - [1. Why this project exists](#1-why-this-project-exists)
 - [2. What changed between 1.18.1 and 1.36.5](#2-what-changed-between-1181-and-1365)
@@ -203,19 +203,29 @@ Both contain the same 79 updated rules (Chrome).
 
 ## 5. How to use it
 
-You need Python 3.8 or newer. No other packages are needed.
+The scripts need **Python 3.8 or newer** and no extra packages.
 
-**On macOS**, `python3 --version` in Terminal shows what you have. Then download this repository:
+| | Where Python comes from | Check your version |
+| :--- | :--- | :--- |
+| **macOS** | `python3` comes with Apple's Command Line Tools. If they aren't installed yet, macOS offers to install them the first time you run it. | `python3 --version` |
+| **Windows 10/11** | Not included. Download and install it from [python.org](https://www.python.org/downloads/windows/). | `py --version` |
+
+On Windows, the Chrome setup has been tested with Python 3.12.6.
+
+Click the arrow under your browser and system to show the steps.
+
+### Setup for Chrome (macOS)
+
+<details>
+<summary>Show the steps for Chrome on macOS</summary>
+
+> 1.18.1 has the same extension ID as the Chrome Web Store version, so you can't use both in one Chrome profile. Removing an extension deletes its settings and API keys, so save those first.
+
+First, download this repository:
 
 ```bash
 git clone https://github.com/gemnioo/immersive-translate-rules.git ~/Downloads/immersive-translate-rules
 ```
-
-**On Windows**, go straight to [Setup for Chrome (Windows 10/11)](#setup-for-chrome-windows-1011).
-
-### Setup for Chrome (macOS)
-
-> 1.18.1 has the same extension ID as the Chrome Web Store version, so you can't use both in one Chrome profile. Removing an extension deletes its settings and API keys, so save those first.
 
 **1. Get 1.18.1.** Download [chrome-immersive-translate-1.18.1.zip](https://github.com/immersive-translate/immersive-translate/releases/download/v1.18.1/chrome-immersive-translate-1.18.1.zip) and unzip it to a place where it can stay, for example your Desktop. Chrome loads the extension from this folder every time it starts.
 
@@ -256,11 +266,16 @@ https://x.com/home?imt_refresh_rule=1
 
 **To check that it worked**, open `chrome-extension://bpoadfkcbjbfhfodiogcnhhhpibjhbnh/options.html#developer`, expand the local storage object and search for `buildinConfigUpdatedAt`. It should show the same date as the end of [`default_config.json`](default_config.json).
 
+</details>
+
 ### Setup for Chrome (Windows 10/11)
+
+<details>
+<summary>Show the steps for Chrome on Windows 10/11</summary>
 
 > The note about the Chrome Web Store version above applies here too: save your settings and API keys before you remove it.
 
-Run the commands in **PowerShell** (press Start and type `powershell`). These steps haven't been tested on a real Windows PC yet. If something doesn't work, please open an issue.
+Run the commands in **PowerShell** (press Start and type `powershell`). If something doesn't work, please open an issue.
 
 **1. Check Python.**
 
@@ -296,9 +311,19 @@ You should see the same 7 `patched …` lines as on macOS.
 
 **5. Load it in Chrome.** Open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the folder `chrome-immersive-translate-1.18.1` in your user folder (`C:\Users\<your name>`).
 
-**6. Finish** with steps 4 and 5 of [Setup for Chrome (macOS)](#setup-for-chrome-macos): get the rules now, and clear old pasted rules. They are the same on Windows, and so is the check at the end.
+**6. Get the rules now** instead of waiting for the hourly check. Open this page, wait about 10 seconds, then reload it:
 
-### Setup for Firefox (macOS)
+```text
+https://x.com/home?imt_refresh_rule=1
+```
+
+**7. Clear old pasted rules.** If you pasted rules from this project into **Edit User Rules** before, remove them. The feed replaces them.
+
+**To check that it worked**, open `chrome-extension://bpoadfkcbjbfhfodiogcnhhhpibjhbnh/options.html#developer`, expand the local storage object and search for `buildinConfigUpdatedAt`. It should show the same date as the end of [`default_config.json`](default_config.json).
+
+</details>
+
+### Before you set up Firefox
 
 **Firefox has its own feed file, `default_config.firefox.json`. Don't use the Chrome file there.**
 
@@ -310,27 +335,40 @@ Then choose the way that fits your Firefox:
 
 | Your Firefox | What to do | New rules |
 | :--- | :--- | :--- |
-| Developer Edition, Nightly or ESR | **A.** Install a patched `.xpi` | arrive by themselves |
-| Regular Firefox | **B.** Run a short snippet | run it again after each feed update |
+| Developer Edition, Nightly or ESR | **A.** Install a patched `.xpi` (not tested) | arrive by themselves |
+| Regular Firefox, with the Mozilla-signed 1.18.1 | **B.** Run a short snippet | run it again after each feed update |
 
 Regular Firefox only installs add-ons signed by Mozilla. Changing the download address breaks that signature, so a patched `.xpi` can't be installed there.
 
-#### A. Patched .xpi (Developer Edition, Nightly, ESR)
+**Developer Edition, Nightly, or ESR** — Method A (patched `.xpi`) way has not been tested.
 
-1. Download [firefox-immersive-translate-1.18.1.zip](https://github.com/immersive-translate/immersive-translate/releases/download/v1.18.1/firefox-immersive-translate-1.18.1.zip) and unzip it in Downloads.
-2. Patch and pack it:
+### Setup for Firefox (macOS)
+
+<details>
+<summary>Show the steps for Firefox on macOS</summary>
+
+#### A. Patched .xpi (Developer Edition, Nightly, ESR): not tested
+
+1. Download this repository, if you haven't yet:
+
+   ```bash
+   git clone https://github.com/gemnioo/immersive-translate-rules.git ~/Downloads/immersive-translate-rules
+   ```
+
+2. Download [firefox-immersive-translate-1.18.1.zip](https://github.com/immersive-translate/immersive-translate/releases/download/v1.18.1/firefox-immersive-translate-1.18.1.zip) and unzip it in Downloads.
+3. Patch and pack it:
 
    ```bash
    python3 ~/Downloads/immersive-translate-rules/patch_feed_url.py --ext-dir ~/Downloads/firefox-immersive-translate-1.18.1 --url https://raw.githubusercontent.com/gemnioo/immersive-translate-rules/main/default_config.firefox.json --xpi ~/Downloads/immersive-translate-1.18.1-feed.xpi
    ```
 
-3. In `about:config`, set `xpinstall.signatures.required` to `false`. This turns off signature checks for **every** add-on in that Firefox.
-4. In `about:addons`, click the gear, then **Install Add-on From File**, and choose the `.xpi`. Install it over the existing version. If you remove the old one first, your settings and API keys are deleted.
-5. Open `https://x.com/home?imt_refresh_rule=1`, wait about 10 seconds and reload.
+4. In `about:config`, set `xpinstall.signatures.required` to `false`. This turns off signature checks for **every** add-on in that Firefox.
+5. In `about:addons`, click the gear, then **Install Add-on From File**, and choose the `.xpi`. Install it over the existing version. If you remove the old one first, your settings and API keys are deleted.
+6. Open `https://x.com/home?imt_refresh_rule=1`, wait about 10 seconds and reload.
 
 #### B. Snippet (regular Firefox, with 1.18.1 already installed)
 
-This only works if you already have the Mozilla-signed 1.18.1 add-on. The zip from the GitHub release isn't signed, so regular Firefox won't install it. If you don't have 1.18.1 yet, use way A.
+This only works with the Mozilla-signed 1.18.1 add-on. If you have its `.xpi` file but it isn't installed, open `about:addons`, click the gear, then **Install Add-on From File**. The zip from the GitHub release isn't signed, so regular Firefox won't install it, and this project doesn't provide the signed file.
 
 1. Open `about:debugging#/runtime/this-firefox`, find Immersive Translate, click **Inspect** and open **Console**.
 2. Paste this and press Enter. Firefox may ask you to type `allow pasting` first.
@@ -340,6 +378,60 @@ This only works if you already have the Mozilla-signed 1.18.1 add-on. The zip fr
    ```
 
 3. When it prints `rules updated`, reload your open pages. The rules stay after a restart.
+
+</details>
+
+### Setup for Firefox (Windows 10/11)
+
+<details>
+<summary>Show the steps for Firefox on Windows 10/11</summary>
+
+#### A. Patched .xpi (Developer Edition, Nightly, ESR): not tested
+
+Run the commands in **PowerShell**. You need Python, see [How to use it](#5-how-to-use-it).
+
+1. Download 1.18.1 and unzip it:
+
+   ```powershell
+   curl.exe -L -o "$HOME\Downloads\firefox-immersive-translate-1.18.1.zip" https://github.com/immersive-translate/immersive-translate/releases/download/v1.18.1/firefox-immersive-translate-1.18.1.zip
+   ```
+
+   ```powershell
+   Expand-Archive "$HOME\Downloads\firefox-immersive-translate-1.18.1.zip" -DestinationPath "$HOME\firefox-immersive-translate-1.18.1"
+   ```
+
+2. Download the patch script:
+
+   ```powershell
+   curl.exe -L -o "$HOME\Downloads\patch_feed_url.py" https://raw.githubusercontent.com/gemnioo/immersive-translate-rules/main/patch_feed_url.py
+   ```
+
+3. Patch and pack the extension:
+
+   ```powershell
+   py "$HOME\Downloads\patch_feed_url.py" --ext-dir "$HOME\firefox-immersive-translate-1.18.1" --url https://raw.githubusercontent.com/gemnioo/immersive-translate-rules/main/default_config.firefox.json --xpi "$HOME\Downloads\immersive-translate-1.18.1-feed.xpi"
+   ```
+
+4. In `about:config`, set `xpinstall.signatures.required` to `false`. This turns off signature checks for **every** add-on in that Firefox.
+5. In `about:addons`, click the gear, then **Install Add-on From File**, and choose the `.xpi`. Install it over the existing version. If you remove the old one first, your settings and API keys are deleted.
+6. Open `https://x.com/home?imt_refresh_rule=1`, wait about 10 seconds and reload.
+
+#### B. Snippet (regular Firefox, with 1.18.1 already installed)
+
+These steps are the same as on macOS. You don't need Python or PowerShell.
+
+This only works with the Mozilla-signed 1.18.1 add-on. If you have its `.xpi` file but it isn't installed, open `about:addons`, click the gear, then **Install Add-on From File**. The zip from the GitHub release isn't signed, so regular Firefox won't install it, and this project doesn't provide the signed file.
+
+1. Open `about:debugging#/runtime/this-firefox`, find Immersive Translate, click **Inspect** and open **Console**.
+2. Paste this and press Enter. Firefox may ask you to type `allow pasting` first.
+
+   ```js
+   fetch("https://raw.githubusercontent.com/gemnioo/immersive-translate-rules/main/default_config.firefox.json").then(r => r.json()).then(c => browser.storage.local.set({buildinConfig: c})).then(() => console.log("rules updated"))
+   ```
+
+3. When it prints `rules updated`, reload your open pages. The rules stay after a restart.
+
+</details>
 
 ### How the feed gets updated
 
@@ -401,6 +493,10 @@ On Windows (it shows the same number in capital letters):
 
 ```powershell
 Get-FileHash "$HOME\Downloads\chrome-immersive-translate-1.18.1.zip"
+```
+
+```powershell
+Get-FileHash "$HOME\Downloads\firefox-immersive-translate-1.18.1.zip"
 ```
 
 | File | SHA-256 |
